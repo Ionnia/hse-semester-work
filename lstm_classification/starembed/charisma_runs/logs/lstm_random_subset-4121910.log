@@ -1,0 +1,11 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/StarEmbed
+OUTPUT_DIR = /home/vkbaymakanov/results/results-4121910
+STRATEGY = random_subset | EXPANSION_FACTOR = 1
+NUM_EPOCHS = 500 | PATIENCE = 10 | EXPANSION_FACTOR = 1 | N_JOBS = 2
+Classes: 7
+Train: 28921, Val: 4148
+sequences: 28921 кривых полной длины, признаков=6
+
+=== Experiment: 2. Deep BiLSTM | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=3072 ===
+Model: LSTMDeep | params=3,683,591 | input_dim=4

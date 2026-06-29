@@ -1,0 +1,22 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Archives
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large external datasets / arrays (kept local — exceed GitHub's 100MB limit)
+datasets/StarEmbed
+datasets/Plasticc
+auto_research/dataset/
+auto_research/_ref_seq.npy
+auto_research/_ref_lab.npy

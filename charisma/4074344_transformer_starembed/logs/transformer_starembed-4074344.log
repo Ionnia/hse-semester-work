@@ -1,0 +1,429 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/StarEmbed
+OUTPUT_DIR = ./results-4074344
+NUM_EPOCHS = 200 | PATIENCE = 10 | N_JOBS = 2
+Classes: 7
+Train: 28921, Val: 4148
+sequences shape (all features): (28921, 512, 6)
+
+=== Experiment: 1. Transformer+Linear | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerLinear | params=266,767 | input_dim=4
+Epoch 01/200 | train_loss=1.9986 | val_loss=1.9771 | 18.0s
+Epoch 02/200 | train_loss=1.9666 | val_loss=1.9526 | 12.9s
+Epoch 03/200 | train_loss=1.9594 | val_loss=1.9453 | 12.9s
+Epoch 04/200 | train_loss=1.9404 | val_loss=1.9513 | 12.9s
+Epoch 05/200 | train_loss=1.9126 | val_loss=1.9416 | 12.9s
+Epoch 06/200 | train_loss=1.8571 | val_loss=1.8730 | 12.9s
+Epoch 07/200 | train_loss=1.7726 | val_loss=1.8909 | 12.9s
+Epoch 08/200 | train_loss=1.7170 | val_loss=1.8108 | 12.9s
+Epoch 09/200 | train_loss=1.6366 | val_loss=1.6898 | 12.9s
+Epoch 10/200 | train_loss=1.5962 | val_loss=1.6724 | 12.9s
+Epoch 11/200 | train_loss=1.5067 | val_loss=1.5884 | 12.9s
+Epoch 12/200 | train_loss=1.4639 | val_loss=1.5074 | 12.9s
+Epoch 13/200 | train_loss=1.4238 | val_loss=1.4542 | 12.9s
+Epoch 14/200 | train_loss=1.3889 | val_loss=1.5757 | 12.9s
+Epoch 15/200 | train_loss=1.3607 | val_loss=1.4006 | 12.9s
+Epoch 16/200 | train_loss=1.3095 | val_loss=1.3192 | 12.9s
+Epoch 17/200 | train_loss=1.2920 | val_loss=1.4106 | 12.9s
+Epoch 18/200 | train_loss=1.2539 | val_loss=1.3273 | 12.9s
+Epoch 19/200 | train_loss=1.2450 | val_loss=1.2689 | 12.9s
+Epoch 20/200 | train_loss=1.2386 | val_loss=1.2745 | 12.9s
+Epoch 21/200 | train_loss=1.2058 | val_loss=1.1912 | 12.9s
+Epoch 22/200 | train_loss=1.1970 | val_loss=1.1919 | 12.9s
+Epoch 23/200 | train_loss=1.1944 | val_loss=1.2057 | 12.9s
+Epoch 24/200 | train_loss=1.1694 | val_loss=1.2032 | 12.9s
+Epoch 25/200 | train_loss=1.1497 | val_loss=1.3174 | 12.9s
+Epoch 26/200 | train_loss=1.1452 | val_loss=1.2266 | 12.9s
+Epoch 27/200 | train_loss=1.1544 | val_loss=1.2029 | 12.9s
+Epoch 28/200 | train_loss=1.1084 | val_loss=1.1892 | 12.9s
+Epoch 29/200 | train_loss=1.0904 | val_loss=1.2105 | 12.9s
+Epoch 30/200 | train_loss=1.1093 | val_loss=1.1725 | 12.9s
+Epoch 31/200 | train_loss=1.1155 | val_loss=1.1566 | 12.9s
+Epoch 32/200 | train_loss=1.0788 | val_loss=1.1264 | 12.9s
+Epoch 33/200 | train_loss=1.1015 | val_loss=1.1818 | 12.9s
+Epoch 34/200 | train_loss=1.0820 | val_loss=1.2086 | 12.9s
+Epoch 35/200 | train_loss=1.0714 | val_loss=1.2397 | 12.9s
+Epoch 36/200 | train_loss=1.1109 | val_loss=1.1576 | 12.9s
+Epoch 37/200 | train_loss=1.1117 | val_loss=1.2714 | 12.9s
+Epoch 38/200 | train_loss=1.0745 | val_loss=1.1188 | 12.9s
+Epoch 39/200 | train_loss=1.0424 | val_loss=1.1103 | 12.9s
+Epoch 40/200 | train_loss=1.0234 | val_loss=1.1822 | 12.9s
+Epoch 41/200 | train_loss=1.0577 | val_loss=1.1261 | 12.9s
+Epoch 42/200 | train_loss=1.0405 | val_loss=1.1419 | 12.9s
+Epoch 43/200 | train_loss=1.0078 | val_loss=1.0978 | 12.9s
+Epoch 44/200 | train_loss=1.0053 | val_loss=1.1278 | 12.9s
+Epoch 45/200 | train_loss=0.9881 | val_loss=1.1324 | 12.9s
+Epoch 46/200 | train_loss=0.9666 | val_loss=1.0846 | 12.9s
+Epoch 47/200 | train_loss=0.9725 | val_loss=1.0838 | 12.9s
+Epoch 48/200 | train_loss=0.9827 | val_loss=1.1157 | 12.9s
+Epoch 49/200 | train_loss=0.9671 | val_loss=1.1193 | 12.9s
+Epoch 50/200 | train_loss=0.9681 | val_loss=1.1617 | 12.9s
+Epoch 51/200 | train_loss=0.9513 | val_loss=1.0409 | 12.9s
+Epoch 52/200 | train_loss=0.9148 | val_loss=1.0946 | 12.9s
+Epoch 53/200 | train_loss=0.9297 | val_loss=1.1462 | 12.9s
+Epoch 54/200 | train_loss=0.9218 | val_loss=1.1166 | 12.9s
+Epoch 55/200 | train_loss=0.8915 | val_loss=1.1033 | 12.9s
+Epoch 56/200 | train_loss=0.9004 | val_loss=1.1032 | 12.9s
+Epoch 57/200 | train_loss=0.8947 | val_loss=1.0595 | 12.9s
+Epoch 58/200 | train_loss=0.8827 | val_loss=1.1142 | 12.9s
+Epoch 59/200 | train_loss=0.8931 | val_loss=1.1238 | 12.9s
+Epoch 60/200 | train_loss=0.8951 | val_loss=1.2326 | 12.9s
+Epoch 61/200 | train_loss=0.9078 | val_loss=1.1239 | 12.9s
+Early stopping at epoch 61: best_val_loss=1.0409
+Restored best model from epoch 51 with val_loss=1.0409
+--- Metrics: 1. Transformer+Linear ---
+    Accuracy          : 0.5516
+    Balanced Accuracy : 0.5485
+    Macro F1          : 0.4158
+    Weighted F1       : 0.6037
+    ROC AUC (micro)   : 0.8889
+    ROC AUC (macro)   : 0.8800
+    best_epoch        : 51
+    best_val_loss     : 1.0409
+    train_losses      : [1.9986, 1.9666, 1.9594, 1.9404, 1.9126, 1.8571, 1.7726, 1.717, 1.6366, 1.5962, 1.5067, 1.4639, 1.4238, 1.3889, 1.3607, 1.3095, 1.292, 1.2539, 1.245, 1.2386, 1.2058, 1.197, 1.1944, 1.1694, 1.1497, 1.1452, 1.1544, 1.1084, 1.0904, 1.1093, 1.1155, 1.0788, 1.1015, 1.082, 1.0714, 1.1109, 1.1117, 1.0745, 1.0424, 1.0234, 1.0577, 1.0405, 1.0078, 1.0053, 0.9881, 0.9666, 0.9725, 0.9827, 0.9671, 0.9681, 0.9513, 0.9148, 0.9297, 0.9218, 0.8915, 0.9004, 0.8947, 0.8827, 0.8931, 0.8951, 0.9078]
+    val_losses        : [1.9771, 1.9526, 1.9453, 1.9513, 1.9416, 1.873, 1.8909, 1.8108, 1.6898, 1.6724, 1.5884, 1.5074, 1.4542, 1.5757, 1.4006, 1.3192, 1.4106, 1.3273, 1.2689, 1.2745, 1.1912, 1.1919, 1.2057, 1.2032, 1.3174, 1.2266, 1.2029, 1.1892, 1.2105, 1.1725, 1.1566, 1.1264, 1.1818, 1.2086, 1.2397, 1.1576, 1.2714, 1.1188, 1.1103, 1.1822, 1.1261, 1.1419, 1.0978, 1.1278, 1.1324, 1.0846, 1.0838, 1.1157, 1.1193, 1.1617, 1.0409, 1.0946, 1.1462, 1.1166, 1.1033, 1.1032, 1.0595, 1.1142, 1.1238, 1.2326, 1.1239]
+
+===== Сводная таблица метрик =====
+                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear    0.5516             0.5485    0.4158       0.6037           0.8889             0.88
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 2. Deep Transformer | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerDeep | params=843,919 | input_dim=4
+Epoch 01/200 | train_loss=1.9531 | val_loss=1.9402 | 28.0s
+Epoch 02/200 | train_loss=1.9495 | val_loss=1.9437 | 28.0s
+Epoch 03/200 | train_loss=1.9484 | val_loss=1.9435 | 27.9s
+Epoch 04/200 | train_loss=1.9474 | val_loss=1.9442 | 28.0s
+Epoch 05/200 | train_loss=1.9470 | val_loss=1.9424 | 28.0s
+Epoch 06/200 | train_loss=1.9468 | val_loss=1.9442 | 28.0s
+Epoch 07/200 | train_loss=1.9465 | val_loss=1.9446 | 27.9s
+Epoch 08/200 | train_loss=1.9463 | val_loss=1.9430 | 28.0s
+Epoch 09/200 | train_loss=1.9465 | val_loss=1.9475 | 28.0s
+Epoch 10/200 | train_loss=1.9462 | val_loss=1.9592 | 28.0s
+Epoch 11/200 | train_loss=1.9466 | val_loss=1.9533 | 28.0s
+Early stopping at epoch 11: best_val_loss=1.9402
+Restored best model from epoch 1 with val_loss=1.9402
+--- Metrics: 2. Deep Transformer ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.6194
+    ROC AUC (macro)   : 0.4972
+    best_epoch        : 1
+    best_val_loss     : 1.9402
+    train_losses      : [1.9531, 1.9495, 1.9484, 1.9474, 1.947, 1.9468, 1.9465, 1.9463, 1.9465, 1.9462, 1.9466]
+    val_losses        : [1.9402, 1.9437, 1.9435, 1.9442, 1.9424, 1.9442, 1.9446, 1.943, 1.9475, 1.9592, 1.9533]
+
+===== Сводная таблица метрик =====
+                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear    0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer      0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 3. Deep Transformer GELU | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerDeep | params=843,919 | input_dim=4
+Epoch 01/200 | train_loss=1.9589 | val_loss=1.9395 | 27.9s
+Epoch 02/200 | train_loss=1.9497 | val_loss=1.9486 | 28.0s
+Epoch 03/200 | train_loss=1.9508 | val_loss=1.9486 | 28.0s
+Epoch 04/200 | train_loss=1.9474 | val_loss=1.9483 | 28.0s
+Epoch 05/200 | train_loss=1.9477 | val_loss=1.9469 | 28.0s
+Epoch 06/200 | train_loss=1.9472 | val_loss=1.9508 | 28.1s
+Epoch 07/200 | train_loss=1.9471 | val_loss=1.9465 | 28.0s
+Epoch 08/200 | train_loss=1.9470 | val_loss=1.9463 | 28.0s
+Epoch 09/200 | train_loss=1.9472 | val_loss=1.9457 | 28.0s
+Epoch 10/200 | train_loss=1.9466 | val_loss=1.9448 | 28.0s
+Epoch 11/200 | train_loss=1.9468 | val_loss=1.9456 | 28.0s
+Early stopping at epoch 11: best_val_loss=1.9395
+Restored best model from epoch 1 with val_loss=1.9395
+--- Metrics: 3. Deep Transformer GELU ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.5003
+    ROC AUC (macro)   : 0.5063
+    best_epoch        : 1
+    best_val_loss     : 1.9395
+    train_losses      : [1.9589, 1.9497, 1.9508, 1.9474, 1.9477, 1.9472, 1.9471, 1.947, 1.9472, 1.9466, 1.9468]
+    val_losses        : [1.9395, 1.9486, 1.9486, 1.9483, 1.9469, 1.9508, 1.9465, 1.9463, 1.9457, 1.9448, 1.9456]
+
+===== Сводная таблица метрик =====
+                          Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear       0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer         0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU    0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+
+Все результаты сохранены в: ./results-4074344
+BATCH_SIZE_OVERRIDE = 768
+
+=== Experiment: 4. Deep Transformer wide-head | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: TransformerDeep | params=1,977,999 | input_dim=4
+Epoch 01/200 | train_loss=1.9574 | val_loss=1.9457 | 28.0s
+Epoch 02/200 | train_loss=1.9468 | val_loss=1.9479 | 28.0s
+Epoch 03/200 | train_loss=1.9477 | val_loss=1.9454 | 28.0s
+Epoch 04/200 | train_loss=1.9471 | val_loss=1.9460 | 28.0s
+Epoch 05/200 | train_loss=1.9463 | val_loss=1.9460 | 28.0s
+Epoch 06/200 | train_loss=1.9460 | val_loss=1.9478 | 28.0s
+Epoch 07/200 | train_loss=1.9467 | val_loss=1.9461 | 28.0s
+Epoch 08/200 | train_loss=1.9464 | val_loss=1.9587 | 28.0s
+Epoch 09/200 | train_loss=1.9465 | val_loss=1.9761 | 28.0s
+Epoch 10/200 | train_loss=1.9464 | val_loss=2.1137 | 28.0s
+Epoch 11/200 | train_loss=1.9465 | val_loss=2.4603 | 28.0s
+Epoch 12/200 | train_loss=1.9465 | val_loss=2.5167 | 28.0s
+Epoch 13/200 | train_loss=1.9466 | val_loss=3.0813 | 28.0s
+Early stopping at epoch 13: best_val_loss=1.9454
+Restored best model from epoch 3 with val_loss=1.9454
+--- Metrics: 4. Deep Transformer wide-head ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.5386
+    ROC AUC (macro)   : 0.5069
+    best_epoch        : 3
+    best_val_loss     : 1.9454
+    train_losses      : [1.9574, 1.9468, 1.9477, 1.9471, 1.9463, 1.946, 1.9467, 1.9464, 1.9465, 1.9464, 1.9465, 1.9465, 1.9466]
+    val_losses        : [1.9457, 1.9479, 1.9454, 1.946, 1.946, 1.9478, 1.9461, 1.9587, 1.9761, 2.1137, 2.4603, 2.5167, 3.0813]
+
+===== Сводная таблица метрик =====
+                               Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear            0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer              0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU         0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head    0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 5. Deep Transformer GELU wide-head | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: TransformerDeep | params=1,977,999 | input_dim=4
+Epoch 01/200 | train_loss=1.9620 | val_loss=1.9495 | 28.0s
+Epoch 02/200 | train_loss=1.9512 | val_loss=1.9484 | 28.1s
+Epoch 03/200 | train_loss=1.9508 | val_loss=1.9487 | 28.1s
+Epoch 04/200 | train_loss=1.9517 | val_loss=1.9497 | 28.1s
+Epoch 05/200 | train_loss=1.9504 | val_loss=1.9501 | 28.1s
+Epoch 06/200 | train_loss=1.9484 | val_loss=1.9465 | 28.1s
+Epoch 07/200 | train_loss=1.9496 | val_loss=1.9472 | 28.1s
+Epoch 08/200 | train_loss=1.9486 | val_loss=1.9460 | 28.1s
+Epoch 09/200 | train_loss=1.9511 | val_loss=1.9462 | 28.1s
+Epoch 10/200 | train_loss=1.9484 | val_loss=1.9457 | 28.1s
+Epoch 11/200 | train_loss=1.9470 | val_loss=1.9509 | 28.1s
+Epoch 12/200 | train_loss=1.9490 | val_loss=1.9465 | 28.1s
+Epoch 13/200 | train_loss=1.9467 | val_loss=1.9458 | 28.1s
+Epoch 14/200 | train_loss=1.9462 | val_loss=1.9457 | 28.1s
+Epoch 15/200 | train_loss=1.9469 | val_loss=1.9457 | 28.1s
+Epoch 16/200 | train_loss=1.9463 | val_loss=1.9458 | 28.1s
+Epoch 17/200 | train_loss=1.9462 | val_loss=1.9459 | 28.1s
+Epoch 18/200 | train_loss=1.9461 | val_loss=1.9458 | 28.1s
+Epoch 19/200 | train_loss=1.9461 | val_loss=1.9457 | 28.1s
+Epoch 20/200 | train_loss=1.9462 | val_loss=1.9458 | 28.1s
+Early stopping at epoch 20: best_val_loss=1.9457
+Restored best model from epoch 10 with val_loss=1.9457
+--- Metrics: 5. Deep Transformer GELU wide-head ---
+    Accuracy          : 0.6760
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.1152
+    Weighted F1       : 0.5453
+    ROC AUC (micro)   : 0.8676
+    ROC AUC (macro)   : 0.5119
+    best_epoch        : 10
+    best_val_loss     : 1.9457
+    train_losses      : [1.962, 1.9512, 1.9508, 1.9517, 1.9504, 1.9484, 1.9496, 1.9486, 1.9511, 1.9484, 1.947, 1.949, 1.9467, 1.9462, 1.9469, 1.9463, 1.9462, 1.9461, 1.9461, 1.9462]
+    val_losses        : [1.9495, 1.9484, 1.9487, 1.9497, 1.9501, 1.9465, 1.9472, 1.946, 1.9462, 1.9457, 1.9509, 1.9465, 1.9458, 1.9457, 1.9457, 1.9458, 1.9459, 1.9458, 1.9457, 1.9458]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                   0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU              0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head         0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head    0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 6. Conv1d+Transformer | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: ConvTransformer | params=2,078,599 | input_dim=4
+Epoch 01/200 | train_loss=1.9566 | val_loss=1.9462 | 32.3s
+Epoch 02/200 | train_loss=1.9479 | val_loss=1.9460 | 28.7s
+Epoch 03/200 | train_loss=1.9464 | val_loss=1.9455 | 28.7s
+Epoch 04/200 | train_loss=1.9462 | val_loss=1.9454 | 28.7s
+Epoch 05/200 | train_loss=1.9464 | val_loss=1.9454 | 28.7s
+Epoch 06/200 | train_loss=1.9462 | val_loss=1.9466 | 28.7s
+Epoch 07/200 | train_loss=1.9480 | val_loss=1.9467 | 28.7s
+Epoch 08/200 | train_loss=1.9464 | val_loss=1.9525 | 28.7s
+Epoch 09/200 | train_loss=1.9466 | val_loss=1.9650 | 28.7s
+Epoch 10/200 | train_loss=1.9461 | val_loss=2.0319 | 28.7s
+Epoch 11/200 | train_loss=1.9474 | val_loss=1.9871 | 28.8s
+Epoch 12/200 | train_loss=1.9469 | val_loss=2.1760 | 28.8s
+Epoch 13/200 | train_loss=1.9469 | val_loss=2.5121 | 28.7s
+Epoch 14/200 | train_loss=1.9462 | val_loss=3.4445 | 28.8s
+Epoch 15/200 | train_loss=1.9460 | val_loss=3.2219 | 28.8s
+Early stopping at epoch 15: best_val_loss=1.9454
+Restored best model from epoch 5 with val_loss=1.9454
+--- Metrics: 6. Conv1d+Transformer ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.5237
+    ROC AUC (macro)   : 0.5018
+    best_epoch        : 5
+    best_val_loss     : 1.9454
+    train_losses      : [1.9566, 1.9479, 1.9464, 1.9462, 1.9464, 1.9462, 1.948, 1.9464, 1.9466, 1.9461, 1.9474, 1.9469, 1.9469, 1.9462, 1.946]
+    val_losses        : [1.9462, 1.946, 1.9455, 1.9454, 1.9454, 1.9466, 1.9467, 1.9525, 1.965, 2.0319, 1.9871, 2.176, 2.5121, 3.4445, 3.2219]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                   0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU              0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head         0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head    0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+6. Conv1d+Transformer                 0.0338             0.1429    0.0093       0.0022           0.5237           0.5018
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 7. Conv1d+Transformer +features | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled', 'flux_mean_log', 'flux_std_log'] | seq_len=512 | batch=768 ===
+Model: ConvTransformer | params=2,079,879 | input_dim=6
+Epoch 01/200 | train_loss=1.9529 | val_loss=1.9474 | 28.8s
+Epoch 02/200 | train_loss=1.9480 | val_loss=1.9468 | 28.8s
+Epoch 03/200 | train_loss=1.9469 | val_loss=1.9465 | 28.8s
+Epoch 04/200 | train_loss=1.9476 | val_loss=1.9468 | 28.8s
+Epoch 05/200 | train_loss=1.9468 | val_loss=1.9481 | 28.9s
+Epoch 06/200 | train_loss=1.9464 | val_loss=1.9539 | 28.8s
+Epoch 07/200 | train_loss=1.9464 | val_loss=2.0033 | 28.8s
+Epoch 08/200 | train_loss=1.9465 | val_loss=2.1037 | 28.8s
+Epoch 09/200 | train_loss=1.9462 | val_loss=2.1998 | 28.8s
+Epoch 10/200 | train_loss=1.9459 | val_loss=2.8664 | 28.8s
+Epoch 11/200 | train_loss=1.9461 | val_loss=3.7212 | 28.8s
+Epoch 12/200 | train_loss=1.9460 | val_loss=4.5678 | 28.8s
+Epoch 13/200 | train_loss=1.9464 | val_loss=4.6133 | 28.9s
+Early stopping at epoch 13: best_val_loss=1.9465
+Restored best model from epoch 3 with val_loss=1.9465
+--- Metrics: 7. Conv1d+Transformer +features ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.5474
+    ROC AUC (macro)   : 0.4920
+    best_epoch        : 3
+    best_val_loss     : 1.9465
+    train_losses      : [1.9529, 1.948, 1.9469, 1.9476, 1.9468, 1.9464, 1.9464, 1.9465, 1.9462, 1.9459, 1.9461, 1.946, 1.9464]
+    val_losses        : [1.9474, 1.9468, 1.9465, 1.9468, 1.9481, 1.9539, 2.0033, 2.1037, 2.1998, 2.8664, 3.7212, 4.5678, 4.6133]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                   0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU              0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head         0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head    0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+6. Conv1d+Transformer                 0.0338             0.1429    0.0093       0.0022           0.5237           0.5018
+7. Conv1d+Transformer +features       0.0338             0.1429    0.0093       0.0022           0.5474           0.4920
+
+Все результаты сохранены в: ./results-4074344
+Пересобрано @ max_length=1024
+train sequences: (28921, 1024, 6)
+val   sequences: (4148, 1024, 6)
+
+=== Experiment: 8. Conv1d+Transformer @1024 | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=1024 | batch=256 ===
+Model: ConvTransformer | params=2,078,599 | input_dim=4
+Epoch 01/200 | train_loss=1.9538 | val_loss=1.9458 | 83.6s
+Epoch 02/200 | train_loss=1.9474 | val_loss=1.9456 | 83.7s
+Epoch 03/200 | train_loss=1.9479 | val_loss=1.9461 | 83.6s
+Epoch 04/200 | train_loss=1.9479 | val_loss=1.9454 | 83.6s
+Epoch 05/200 | train_loss=1.9465 | val_loss=1.9486 | 83.7s
+Epoch 06/200 | train_loss=1.9461 | val_loss=1.9597 | 83.7s
+Epoch 07/200 | train_loss=1.9475 | val_loss=2.0153 | 83.6s
+Epoch 08/200 | train_loss=1.9465 | val_loss=2.0106 | 83.8s
+Epoch 09/200 | train_loss=1.9468 | val_loss=2.1538 | 85.0s
+Epoch 10/200 | train_loss=1.9464 | val_loss=2.2904 | 83.7s
+Epoch 11/200 | train_loss=1.9479 | val_loss=2.4953 | 83.6s
+Epoch 12/200 | train_loss=1.9476 | val_loss=2.4214 | 83.7s
+Epoch 13/200 | train_loss=1.9463 | val_loss=4.2709 | 83.6s
+Epoch 14/200 | train_loss=1.9457 | val_loss=5.0065 | 83.7s
+Early stopping at epoch 14: best_val_loss=1.9454
+Restored best model from epoch 4 with val_loss=1.9454
+--- Metrics: 8. Conv1d+Transformer @1024 ---
+    Accuracy          : 0.0338
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0093
+    Weighted F1       : 0.0022
+    ROC AUC (micro)   : 0.6280
+    ROC AUC (macro)   : 0.5016
+    best_epoch        : 4
+    best_val_loss     : 1.9454
+    train_losses      : [1.9538, 1.9474, 1.9479, 1.9479, 1.9465, 1.9461, 1.9475, 1.9465, 1.9468, 1.9464, 1.9479, 1.9476, 1.9463, 1.9457]
+    val_losses        : [1.9458, 1.9456, 1.9461, 1.9454, 1.9486, 1.9597, 2.0153, 2.0106, 2.1538, 2.2904, 2.4953, 2.4214, 4.2709, 5.0065]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                   0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU              0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head         0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head    0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+6. Conv1d+Transformer                 0.0338             0.1429    0.0093       0.0022           0.5237           0.5018
+7. Conv1d+Transformer +features       0.0338             0.1429    0.0093       0.0022           0.5474           0.4920
+8. Conv1d+Transformer @1024           0.0338             0.1429    0.0093       0.0022           0.6280           0.5016
+
+Все результаты сохранены в: ./results-4074344
+
+=== Experiment: 9. Conv1d+Transformer +features @1024 | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled', 'flux_mean_log', 'flux_std_log'] | seq_len=1024 | batch=256 ===
+Model: ConvTransformer | params=2,079,879 | input_dim=6
+Epoch 01/200 | train_loss=1.9536 | val_loss=1.9467 | 83.7s
+Epoch 02/200 | train_loss=1.9469 | val_loss=1.9460 | 83.8s
+Epoch 03/200 | train_loss=1.9470 | val_loss=1.9462 | 83.7s
+Epoch 04/200 | train_loss=1.9467 | val_loss=1.9466 | 84.3s
+Epoch 05/200 | train_loss=1.9469 | val_loss=1.9471 | 83.7s
+Epoch 06/200 | train_loss=1.9466 | val_loss=1.9541 | 83.8s
+Epoch 07/200 | train_loss=1.9478 | val_loss=1.9561 | 83.8s
+Epoch 08/200 | train_loss=1.9461 | val_loss=1.9877 | 83.8s
+Epoch 09/200 | train_loss=1.9461 | val_loss=2.0210 | 83.7s
+Epoch 10/200 | train_loss=1.9459 | val_loss=2.5833 | 83.8s
+Epoch 11/200 | train_loss=1.9457 | val_loss=2.9445 | 83.8s
+Epoch 12/200 | train_loss=1.9458 | val_loss=4.1915 | 83.8s
+Early stopping at epoch 12: best_val_loss=1.9460
+Restored best model from epoch 2 with val_loss=1.9460
+--- Metrics: 9. Conv1d+Transformer +features @1024 ---
+    Accuracy          : 0.0499
+    Balanced Accuracy : 0.1429
+    Macro F1          : 0.0136
+    Weighted F1       : 0.0047
+    ROC AUC (micro)   : 0.3328
+    ROC AUC (macro)   : 0.4990
+    best_epoch        : 2
+    best_val_loss     : 1.9460
+    train_losses      : [1.9536, 1.9469, 1.947, 1.9467, 1.9469, 1.9466, 1.9478, 1.9461, 1.9461, 1.9459, 1.9457, 1.9458]
+    val_losses        : [1.9467, 1.946, 1.9462, 1.9466, 1.9471, 1.9541, 1.9561, 1.9877, 2.021, 2.5833, 2.9445, 4.1915]
+
+===== Сводная таблица метрик =====
+                                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                    0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                      0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU                 0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head            0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head       0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+6. Conv1d+Transformer                    0.0338             0.1429    0.0093       0.0022           0.5237           0.5018
+7. Conv1d+Transformer +features          0.0338             0.1429    0.0093       0.0022           0.5474           0.4920
+8. Conv1d+Transformer @1024              0.0338             0.1429    0.0093       0.0022           0.6280           0.5016
+9. Conv1d+Transformer +features @1024    0.0499             0.1429    0.0136       0.0047           0.3328           0.4990
+
+Все результаты сохранены в: ./results-4074344
+
+===== Сводная таблица метрик =====
+                                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                    0.5516             0.5485    0.4158       0.6037           0.8889           0.8800
+2. Deep Transformer                      0.0338             0.1429    0.0093       0.0022           0.6194           0.4972
+3. Deep Transformer GELU                 0.0338             0.1429    0.0093       0.0022           0.5003           0.5063
+4. Deep Transformer wide-head            0.0338             0.1429    0.0093       0.0022           0.5386           0.5069
+5. Deep Transformer GELU wide-head       0.6760             0.1429    0.1152       0.5453           0.8676           0.5119
+6. Conv1d+Transformer                    0.0338             0.1429    0.0093       0.0022           0.5237           0.5018
+7. Conv1d+Transformer +features          0.0338             0.1429    0.0093       0.0022           0.5474           0.4920
+8. Conv1d+Transformer @1024              0.0338             0.1429    0.0093       0.0022           0.6280           0.5016
+9. Conv1d+Transformer +features @1024    0.0499             0.1429    0.0136       0.0047           0.3328           0.4990
+
+Все результаты сохранены в: ./results-4074344

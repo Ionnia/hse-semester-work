@@ -1,0 +1,18 @@
+# Data (large, external — shared via the `dataset` symlink)
+dataset
+
+# Transient experiment artifacts (distilled history lives in EVOLUTION.md)
+runs/
+!runs/.gitkeep
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+._*
+
+# Notebook checkpoints
+.ipynb_checkpoints/

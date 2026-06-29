@@ -1,0 +1,19 @@
+# Data (large, external)
+dataset/
+_ref_seq.npy
+_ref_lab.npy
+
+# Transient experiment artifacts (distilled history lives in EVOLUTION.md)
+runs/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS metadata
+.DS_Store
+._*
+
+# Notebook checkpoints
+.ipynb_checkpoints/

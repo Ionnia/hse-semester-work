@@ -1,0 +1,205 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/StarEmbed
+OUTPUT_DIR = /home/vkbaymakanov/results/results-4122484
+STRATEGY = random_window | EXPANSION_FACTOR = 1
+NUM_EPOCHS = 500 | PATIENCE = 10 | EXPANSION_FACTOR = 1 | N_JOBS = 2
+Classes: 7
+Train: 28921, Val: 4148
+sequences: 28921 кривых полной длины, признаков=6
+
+=== Experiment: 2. Deep BiLSTM | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: LSTMDeep | params=3,683,591 | input_dim=4
+Epoch 01/500 | train_loss=1.9446 | val_loss=1.9627 | 70.8s
+Epoch 02/500 | train_loss=1.9373 | val_loss=1.9547 | 69.6s
+Epoch 03/500 | train_loss=1.9118 | val_loss=1.9470 | 69.3s
+Epoch 04/500 | train_loss=1.8902 | val_loss=1.7682 | 69.7s
+Epoch 05/500 | train_loss=1.8587 | val_loss=1.8258 | 69.5s
+Epoch 06/500 | train_loss=1.8420 | val_loss=1.6044 | 69.4s
+Epoch 07/500 | train_loss=1.7832 | val_loss=1.5465 | 69.4s
+Epoch 08/500 | train_loss=1.7602 | val_loss=1.4081 | 69.8s
+Epoch 09/500 | train_loss=1.7549 | val_loss=1.4079 | 69.4s
+Epoch 10/500 | train_loss=1.7156 | val_loss=1.3926 | 69.6s
+Epoch 11/500 | train_loss=1.7086 | val_loss=1.4429 | 69.5s
+Epoch 12/500 | train_loss=1.6512 | val_loss=1.2482 | 69.6s
+Epoch 13/500 | train_loss=1.7060 | val_loss=1.4170 | 69.2s
+Epoch 14/500 | train_loss=1.6631 | val_loss=1.3320 | 69.3s
+Epoch 15/500 | train_loss=1.6693 | val_loss=1.4367 | 69.0s
+Epoch 16/500 | train_loss=1.6439 | val_loss=1.3162 | 69.4s
+Epoch 17/500 | train_loss=1.6279 | val_loss=1.3123 | 69.4s
+Epoch 18/500 | train_loss=1.5903 | val_loss=1.2331 | 69.7s
+Epoch 19/500 | train_loss=1.6009 | val_loss=1.3439 | 69.4s
+Epoch 20/500 | train_loss=1.6041 | val_loss=1.3273 | 68.8s
+Epoch 21/500 | train_loss=1.5862 | val_loss=1.4555 | 69.2s
+Epoch 22/500 | train_loss=1.6426 | val_loss=1.3371 | 69.4s
+Epoch 23/500 | train_loss=1.5472 | val_loss=1.1968 | 69.1s
+Epoch 24/500 | train_loss=1.5271 | val_loss=1.1384 | 69.3s
+Epoch 25/500 | train_loss=1.5436 | val_loss=1.2343 | 68.8s
+Epoch 26/500 | train_loss=1.5817 | val_loss=1.2702 | 69.0s
+Epoch 27/500 | train_loss=1.5889 | val_loss=1.2900 | 69.5s
+Epoch 28/500 | train_loss=1.4677 | val_loss=1.1676 | 69.3s
+Epoch 29/500 | train_loss=1.5178 | val_loss=1.2050 | 69.0s
+Epoch 30/500 | train_loss=1.5485 | val_loss=1.4402 | 69.6s
+Epoch 31/500 | train_loss=1.4610 | val_loss=1.2954 | 69.1s
+Epoch 32/500 | train_loss=1.5155 | val_loss=1.1980 | 69.2s
+Epoch 33/500 | train_loss=1.4168 | val_loss=1.0855 | 69.3s
+Epoch 34/500 | train_loss=1.4575 | val_loss=1.1875 | 69.3s
+Epoch 35/500 | train_loss=1.3959 | val_loss=1.0837 | 69.6s
+Epoch 36/500 | train_loss=1.5160 | val_loss=1.2384 | 69.3s
+Epoch 37/500 | train_loss=1.5764 | val_loss=1.2957 | 69.7s
+Epoch 38/500 | train_loss=1.4274 | val_loss=1.3003 | 69.3s
+Epoch 39/500 | train_loss=1.4692 | val_loss=1.2720 | 69.4s
+Epoch 40/500 | train_loss=1.5671 | val_loss=1.2153 | 69.3s
+Epoch 41/500 | train_loss=1.4817 | val_loss=1.1477 | 69.6s
+Epoch 42/500 | train_loss=1.4993 | val_loss=1.2522 | 69.0s
+Epoch 43/500 | train_loss=1.4911 | val_loss=1.2129 | 69.5s
+Epoch 44/500 | train_loss=1.5651 | val_loss=1.1817 | 69.3s
+Epoch 45/500 | train_loss=1.3553 | val_loss=1.2471 | 69.8s
+Early stopping at epoch 45: best_val_loss=1.0837
+Restored best model from epoch 35 with val_loss=1.0837
+--- Metrics: 2. Deep BiLSTM ---
+    Accuracy          : 0.4602
+    Balanced Accuracy : 0.5694
+    Macro F1          : 0.3841
+    Weighted F1       : 0.5192
+    ROC AUC (micro)   : 0.8476
+    ROC AUC (macro)   : 0.8660
+    best_epoch        : 35
+    best_val_loss     : 1.0837
+    train_losses      : [1.9446, 1.9373, 1.9118, 1.8902, 1.8587, 1.842, 1.7832, 1.7602, 1.7549, 1.7156, 1.7086, 1.6512, 1.706, 1.6631, 1.6693, 1.6439, 1.6279, 1.5903, 1.6009, 1.6041, 1.5862, 1.6426, 1.5472, 1.5271, 1.5436, 1.5817, 1.5889, 1.4677, 1.5178, 1.5485, 1.461, 1.5155, 1.4168, 1.4575, 1.3959, 1.516, 1.5764, 1.4274, 1.4692, 1.5671, 1.4817, 1.4993, 1.4911, 1.5651, 1.3553]
+    val_losses        : [1.9627, 1.9547, 1.947, 1.7682, 1.8258, 1.6044, 1.5465, 1.4081, 1.4079, 1.3926, 1.4429, 1.2482, 1.417, 1.332, 1.4367, 1.3162, 1.3123, 1.2331, 1.3439, 1.3273, 1.4555, 1.3371, 1.1968, 1.1384, 1.2343, 1.2702, 1.29, 1.1676, 1.205, 1.4402, 1.2954, 1.198, 1.0855, 1.1875, 1.0837, 1.2384, 1.2957, 1.3003, 1.272, 1.2153, 1.1477, 1.2522, 1.2129, 1.1817, 1.2471]
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.4602             0.5694    0.3841       0.5192           0.8476            0.866
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4122484
+
+=== Experiment: 6. Conv1d+LSTM | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: ConvLSTM | params=3,504,903 | input_dim=4
+Epoch 01/500 | train_loss=1.9486 | val_loss=1.9415 | 69.4s
+Epoch 02/500 | train_loss=1.9394 | val_loss=1.9528 | 68.2s
+Epoch 03/500 | train_loss=1.9372 | val_loss=1.9552 | 68.2s
+Epoch 04/500 | train_loss=1.9368 | val_loss=1.9596 | 68.6s
+Epoch 05/500 | train_loss=1.9305 | val_loss=1.9782 | 68.3s
+Epoch 06/500 | train_loss=1.9265 | val_loss=1.9547 | 68.1s
+Epoch 07/500 | train_loss=1.9159 | val_loss=1.9699 | 68.4s
+Epoch 08/500 | train_loss=1.9108 | val_loss=1.9203 | 68.3s
+Epoch 09/500 | train_loss=1.9052 | val_loss=1.8813 | 68.4s
+Epoch 10/500 | train_loss=1.9030 | val_loss=1.8857 | 68.2s
+Epoch 11/500 | train_loss=1.8864 | val_loss=1.8360 | 68.3s
+Epoch 12/500 | train_loss=1.8926 | val_loss=1.8650 | 68.4s
+Epoch 13/500 | train_loss=1.8572 | val_loss=1.8080 | 68.5s
+Epoch 14/500 | train_loss=1.8484 | val_loss=1.7355 | 68.1s
+Epoch 15/500 | train_loss=1.8367 | val_loss=1.6907 | 68.3s
+Epoch 16/500 | train_loss=1.7969 | val_loss=1.6377 | 68.1s
+Epoch 17/500 | train_loss=1.8200 | val_loss=1.6696 | 68.6s
+Epoch 18/500 | train_loss=1.8122 | val_loss=1.6201 | 68.2s
+Epoch 19/500 | train_loss=1.7839 | val_loss=1.6019 | 68.1s
+Epoch 20/500 | train_loss=1.8228 | val_loss=1.5776 | 68.1s
+Epoch 21/500 | train_loss=1.7555 | val_loss=1.5548 | 68.5s
+Epoch 22/500 | train_loss=1.7403 | val_loss=1.5243 | 68.4s
+Epoch 23/500 | train_loss=1.7400 | val_loss=1.5974 | 68.2s
+Epoch 24/500 | train_loss=1.8812 | val_loss=1.6821 | 68.5s
+Epoch 25/500 | train_loss=1.7903 | val_loss=1.5960 | 68.4s
+Epoch 26/500 | train_loss=1.7393 | val_loss=1.5630 | 68.6s
+Epoch 27/500 | train_loss=1.7785 | val_loss=1.5385 | 68.4s
+Epoch 28/500 | train_loss=1.7909 | val_loss=1.6236 | 68.1s
+Epoch 29/500 | train_loss=1.7039 | val_loss=1.5167 | 68.3s
+Epoch 30/500 | train_loss=1.7691 | val_loss=1.5928 | 68.3s
+Epoch 31/500 | train_loss=1.8755 | val_loss=1.5538 | 68.6s
+Epoch 32/500 | train_loss=1.7289 | val_loss=1.5321 | 68.4s
+Epoch 33/500 | train_loss=1.6889 | val_loss=1.5368 | 68.7s
+Epoch 34/500 | train_loss=1.7889 | val_loss=1.5238 | 68.0s
+Epoch 35/500 | train_loss=1.7165 | val_loss=1.5813 | 68.8s
+Epoch 36/500 | train_loss=1.7563 | val_loss=1.4867 | 68.6s
+Epoch 37/500 | train_loss=1.7408 | val_loss=1.5613 | 68.5s
+Epoch 38/500 | train_loss=1.7056 | val_loss=1.5424 | 68.5s
+Epoch 39/500 | train_loss=1.7687 | val_loss=1.6411 | 68.6s
+Epoch 40/500 | train_loss=1.6676 | val_loss=1.5086 | 68.9s
+Epoch 41/500 | train_loss=1.6186 | val_loss=1.4865 | 68.7s
+Epoch 42/500 | train_loss=1.7083 | val_loss=1.5060 | 68.6s
+Epoch 43/500 | train_loss=1.6795 | val_loss=1.5674 | 68.4s
+Epoch 44/500 | train_loss=1.7426 | val_loss=1.5195 | 68.5s
+Epoch 45/500 | train_loss=1.7205 | val_loss=1.4780 | 68.5s
+Epoch 46/500 | train_loss=1.7906 | val_loss=1.4951 | 68.1s
+Epoch 47/500 | train_loss=1.6320 | val_loss=1.4642 | 68.5s
+Epoch 48/500 | train_loss=1.7770 | val_loss=1.6375 | 68.4s
+Epoch 49/500 | train_loss=1.7061 | val_loss=1.5330 | 68.2s
+Epoch 50/500 | train_loss=1.6917 | val_loss=1.5585 | 68.5s
+Epoch 51/500 | train_loss=1.7436 | val_loss=1.5475 | 68.1s
+Epoch 52/500 | train_loss=1.7029 | val_loss=1.4544 | 68.3s
+Epoch 53/500 | train_loss=1.6177 | val_loss=1.4822 | 68.4s
+Epoch 54/500 | train_loss=1.7754 | val_loss=1.5461 | 68.2s
+Epoch 55/500 | train_loss=1.6751 | val_loss=1.5567 | 68.6s
+Epoch 56/500 | train_loss=1.7035 | val_loss=1.4431 | 68.5s
+Epoch 57/500 | train_loss=1.6470 | val_loss=1.5764 | 69.2s
+Epoch 58/500 | train_loss=1.6776 | val_loss=1.4639 | 68.0s
+Epoch 59/500 | train_loss=1.6001 | val_loss=1.4235 | 68.8s
+Epoch 60/500 | train_loss=1.7311 | val_loss=1.5125 | 68.7s
+Epoch 61/500 | train_loss=1.6353 | val_loss=1.4337 | 68.6s
+Epoch 62/500 | train_loss=1.6045 | val_loss=1.3972 | 68.9s
+Epoch 63/500 | train_loss=1.5017 | val_loss=1.4160 | 68.7s
+Epoch 64/500 | train_loss=1.6314 | val_loss=1.3281 | 68.5s
+Epoch 65/500 | train_loss=1.4817 | val_loss=1.3072 | 68.5s
+Epoch 66/500 | train_loss=1.4245 | val_loss=1.3466 | 68.4s
+Epoch 67/500 | train_loss=1.3579 | val_loss=1.3228 | 68.3s
+Epoch 68/500 | train_loss=1.4070 | val_loss=1.3564 | 68.6s
+Epoch 69/500 | train_loss=1.4162 | val_loss=1.4062 | 68.2s
+Epoch 70/500 | train_loss=1.4859 | val_loss=1.2731 | 68.6s
+Epoch 71/500 | train_loss=1.3392 | val_loss=1.1993 | 68.2s
+Epoch 72/500 | train_loss=1.2784 | val_loss=1.2112 | 68.4s
+Epoch 73/500 | train_loss=1.2207 | val_loss=1.3855 | 68.6s
+Epoch 74/500 | train_loss=1.2596 | val_loss=1.2554 | 68.1s
+Epoch 75/500 | train_loss=1.1472 | val_loss=1.1385 | 68.9s
+Epoch 76/500 | train_loss=1.1864 | val_loss=1.3057 | 68.8s
+Epoch 77/500 | train_loss=1.2678 | val_loss=1.2179 | 68.8s
+Epoch 78/500 | train_loss=1.1297 | val_loss=1.1354 | 68.3s
+Epoch 79/500 | train_loss=1.1688 | val_loss=1.1634 | 68.4s
+Epoch 80/500 | train_loss=1.2744 | val_loss=1.1949 | 68.9s
+Epoch 81/500 | train_loss=1.2220 | val_loss=1.1963 | 68.8s
+Epoch 82/500 | train_loss=1.0768 | val_loss=1.0835 | 68.3s
+Epoch 83/500 | train_loss=1.1893 | val_loss=1.1367 | 68.3s
+Epoch 84/500 | train_loss=1.1493 | val_loss=1.2134 | 68.5s
+Epoch 85/500 | train_loss=1.1053 | val_loss=1.1346 | 68.1s
+Epoch 86/500 | train_loss=1.0707 | val_loss=1.0248 | 68.3s
+Epoch 87/500 | train_loss=1.2400 | val_loss=1.1890 | 68.1s
+Epoch 88/500 | train_loss=0.9445 | val_loss=1.0253 | 68.5s
+Epoch 89/500 | train_loss=0.9419 | val_loss=1.2013 | 68.4s
+Epoch 90/500 | train_loss=0.9968 | val_loss=1.1277 | 69.0s
+Epoch 91/500 | train_loss=1.0034 | val_loss=1.1391 | 68.5s
+Epoch 92/500 | train_loss=0.9497 | val_loss=1.1178 | 68.5s
+Epoch 93/500 | train_loss=0.8839 | val_loss=0.9928 | 68.4s
+Epoch 94/500 | train_loss=1.0283 | val_loss=1.1731 | 68.5s
+Epoch 95/500 | train_loss=0.9721 | val_loss=1.0754 | 68.5s
+Epoch 96/500 | train_loss=0.8689 | val_loss=1.0136 | 69.0s
+Epoch 97/500 | train_loss=0.9419 | val_loss=1.0171 | 68.6s
+Epoch 98/500 | train_loss=0.8454 | val_loss=1.0864 | 68.7s
+Epoch 99/500 | train_loss=1.0603 | val_loss=1.1655 | 68.9s
+Epoch 100/500 | train_loss=0.9687 | val_loss=1.0505 | 68.2s
+Epoch 101/500 | train_loss=0.8126 | val_loss=1.0864 | 68.7s
+Epoch 102/500 | train_loss=0.8623 | val_loss=1.0254 | 69.1s
+Epoch 103/500 | train_loss=0.8084 | val_loss=1.1670 | 68.8s
+Early stopping at epoch 103: best_val_loss=0.9928
+Restored best model from epoch 93 with val_loss=0.9928
+--- Metrics: 6. Conv1d+LSTM ---
+    Accuracy          : 0.6905
+    Balanced Accuracy : 0.6178
+    Macro F1          : 0.5410
+    Weighted F1       : 0.7230
+    ROC AUC (micro)   : 0.9362
+    ROC AUC (macro)   : 0.9071
+    best_epoch        : 93
+    best_val_loss     : 0.9928
+    train_losses      : [1.9486, 1.9394, 1.9372, 1.9368, 1.9305, 1.9265, 1.9159, 1.9108, 1.9052, 1.903, 1.8864, 1.8926, 1.8572, 1.8484, 1.8367, 1.7969, 1.82, 1.8122, 1.7839, 1.8228, 1.7555, 1.7403, 1.74, 1.8812, 1.7903, 1.7393, 1.7785, 1.7909, 1.7039, 1.7691, 1.8755, 1.7289, 1.6889, 1.7889, 1.7165, 1.7563, 1.7408, 1.7056, 1.7687, 1.6676, 1.6186, 1.7083, 1.6795, 1.7426, 1.7205, 1.7906, 1.632, 1.777, 1.7061, 1.6917, 1.7436, 1.7029, 1.6177, 1.7754, 1.6751, 1.7035, 1.647, 1.6776, 1.6001, 1.7311, 1.6353, 1.6045, 1.5017, 1.6314, 1.4817, 1.4245, 1.3579, 1.407, 1.4162, 1.4859, 1.3392, 1.2784, 1.2207, 1.2596, 1.1472, 1.1864, 1.2678, 1.1297, 1.1688, 1.2744, 1.222, 1.0768, 1.1893, 1.1493, 1.1053, 1.0707, 1.24, 0.9445, 0.9419, 0.9968, 1.0034, 0.9497, 0.8839, 1.0283, 0.9721, 0.8689, 0.9419, 0.8454, 1.0603, 0.9687, 0.8126, 0.8623, 0.8084]
+    val_losses        : [1.9415, 1.9528, 1.9552, 1.9596, 1.9782, 1.9547, 1.9699, 1.9203, 1.8813, 1.8857, 1.836, 1.865, 1.808, 1.7355, 1.6907, 1.6377, 1.6696, 1.6201, 1.6019, 1.5776, 1.5548, 1.5243, 1.5974, 1.6821, 1.596, 1.563, 1.5385, 1.6236, 1.5167, 1.5928, 1.5538, 1.5321, 1.5368, 1.5238, 1.5813, 1.4867, 1.5613, 1.5424, 1.6411, 1.5086, 1.4865, 1.506, 1.5674, 1.5195, 1.478, 1.4951, 1.4642, 1.6375, 1.533, 1.5585, 1.5475, 1.4544, 1.4822, 1.5461, 1.5567, 1.4431, 1.5764, 1.4639, 1.4235, 1.5125, 1.4337, 1.3972, 1.416, 1.3281, 1.3072, 1.3466, 1.3228, 1.3564, 1.4062, 1.2731, 1.1993, 1.2112, 1.3855, 1.2554, 1.1385, 1.3057, 1.2179, 1.1354, 1.1634, 1.1949, 1.1963, 1.0835, 1.1367, 1.2134, 1.1346, 1.0248, 1.189, 1.0253, 1.2013, 1.1277, 1.1391, 1.1178, 0.9928, 1.1731, 1.0754, 1.0136, 1.0171, 1.0864, 1.1655, 1.0505, 1.0864, 1.0254, 1.167]
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.4602             0.5694    0.3841       0.5192           0.8476           0.8660
+6. Conv1d+LSTM    0.6905             0.6178    0.5410       0.7230           0.9362           0.9071
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4122484
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.4602             0.5694    0.3841       0.5192           0.8476           0.8660
+6. Conv1d+LSTM    0.6905             0.6178    0.5410       0.7230           0.9362           0.9071
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4122484

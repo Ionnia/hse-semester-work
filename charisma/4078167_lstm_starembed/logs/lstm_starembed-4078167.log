@@ -1,0 +1,97 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/StarEmbed
+OUTPUT_DIR = /home/vkbaymakanov/results/results-4078167
+NUM_EPOCHS = 500 | PATIENCE = 15 | EXPANSION_FACTOR = 20 | N_JOBS = 1
+Classes: 7
+Train: 28921, Val: 4148
+sequences: 28921 кривых полной длины, признаков=6
+
+=== Experiment: 2. Deep BiLSTM | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: LSTMDeep | params=3,683,591 | input_dim=4
+Epoch 01/500 | train_loss=1.5155 | val_loss=1.3210 | 455.9s
+Epoch 02/500 | train_loss=1.1074 | val_loss=1.1199 | 451.9s
+Epoch 03/500 | train_loss=0.8688 | val_loss=0.8858 | 452.1s
+Epoch 04/500 | train_loss=0.7363 | val_loss=0.9325 | 453.0s
+Epoch 05/500 | train_loss=0.6601 | val_loss=0.8170 | 453.2s
+Epoch 06/500 | train_loss=0.5825 | val_loss=0.8531 | 453.2s
+Epoch 07/500 | train_loss=0.5286 | val_loss=0.8603 | 453.2s
+Epoch 08/500 | train_loss=0.4870 | val_loss=0.9524 | 452.7s
+Epoch 09/500 | train_loss=0.4357 | val_loss=0.9146 | 453.8s
+Epoch 10/500 | train_loss=0.4139 | val_loss=0.9185 | 453.3s
+Epoch 11/500 | train_loss=0.3861 | val_loss=0.8623 | 453.4s
+Epoch 12/500 | train_loss=0.3620 | val_loss=0.9296 | 452.8s
+Epoch 13/500 | train_loss=0.3547 | val_loss=1.0738 | 453.5s
+Epoch 14/500 | train_loss=0.3332 | val_loss=1.0018 | 453.3s
+Epoch 15/500 | train_loss=0.3246 | val_loss=1.0017 | 453.4s
+Epoch 16/500 | train_loss=0.3048 | val_loss=1.1594 | 454.0s
+Epoch 17/500 | train_loss=0.2923 | val_loss=1.4222 | 453.7s
+Epoch 18/500 | train_loss=0.2752 | val_loss=1.0698 | 454.0s
+Epoch 19/500 | train_loss=0.2694 | val_loss=1.2027 | 454.2s
+Epoch 20/500 | train_loss=0.2619 | val_loss=1.0554 | 454.5s
+Early stopping at epoch 20: best_val_loss=0.8170
+Restored best model from epoch 5 with val_loss=0.8170
+--- Metrics: 2. Deep BiLSTM ---
+    Accuracy          : 0.6861
+    Balanced Accuracy : 0.7015
+    Macro F1          : 0.5651
+    Weighted F1       : 0.7201
+    ROC AUC (micro)   : 0.9385
+    ROC AUC (macro)   : 0.9420
+    best_epoch        : 5
+    best_val_loss     : 0.8170
+    train_losses      : [1.5155, 1.1074, 0.8688, 0.7363, 0.6601, 0.5825, 0.5286, 0.487, 0.4357, 0.4139, 0.3861, 0.362, 0.3547, 0.3332, 0.3246, 0.3048, 0.2923, 0.2752, 0.2694, 0.2619]
+    val_losses        : [1.321, 1.1199, 0.8858, 0.9325, 0.817, 0.8531, 0.8603, 0.9524, 0.9146, 0.9185, 0.8623, 0.9296, 1.0738, 1.0018, 1.0017, 1.1594, 1.4222, 1.0698, 1.2027, 1.0554]
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.6861             0.7015    0.5651       0.7201           0.9385            0.942
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4078167
+
+=== Experiment: 6. Conv1d+LSTM | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: ConvLSTM | params=3,504,903 | input_dim=4
+Epoch 01/500 | train_loss=1.7489 | val_loss=1.5876 | 443.3s
+Epoch 02/500 | train_loss=1.5927 | val_loss=1.5450 | 439.9s
+Epoch 03/500 | train_loss=1.5338 | val_loss=1.5358 | 439.2s
+Epoch 04/500 | train_loss=1.3219 | val_loss=1.0373 | 441.2s
+Epoch 05/500 | train_loss=0.8816 | val_loss=0.8220 | 445.4s
+Epoch 06/500 | train_loss=0.7480 | val_loss=0.7459 | 445.1s
+Epoch 07/500 | train_loss=0.7293 | val_loss=0.8191 | 446.0s
+Epoch 08/500 | train_loss=0.6506 | val_loss=0.7937 | 445.9s
+Epoch 09/500 | train_loss=0.6386 | val_loss=0.9455 | 446.1s
+Epoch 10/500 | train_loss=0.5837 | val_loss=0.8543 | 446.0s
+Epoch 11/500 | train_loss=0.5487 | val_loss=0.7875 | 445.3s
+Epoch 12/500 | train_loss=0.5324 | val_loss=0.7635 | 445.0s
+Epoch 13/500 | train_loss=0.5305 | val_loss=0.8534 | 444.7s
+Epoch 14/500 | train_loss=0.5288 | val_loss=0.9150 | 444.8s
+Epoch 15/500 | train_loss=0.5413 | val_loss=0.9191 | 444.9s
+Epoch 16/500 | train_loss=0.4971 | val_loss=0.9992 | 444.7s
+Epoch 17/500 | train_loss=0.4806 | val_loss=0.8044 | 444.6s
+Epoch 18/500 | train_loss=0.4692 | val_loss=0.8856 | 445.0s
+Epoch 19/500 | train_loss=0.4324 | val_loss=0.8546 | 444.1s
+Epoch 20/500 | train_loss=0.4205 | val_loss=0.8358 | 444.1s
+Epoch 21/500 | train_loss=0.4227 | val_loss=0.9216 | 444.3s
+Early stopping at epoch 21: best_val_loss=0.7459
+Restored best model from epoch 6 with val_loss=0.7459
+--- Metrics: 6. Conv1d+LSTM ---
+    Accuracy          : 0.6668
+    Balanced Accuracy : 0.7096
+    Macro F1          : 0.5361
+    Weighted F1       : 0.7089
+    ROC AUC (micro)   : 0.9306
+    ROC AUC (macro)   : 0.9433
+    best_epoch        : 6
+    best_val_loss     : 0.7459
+    train_losses      : [1.7489, 1.5927, 1.5338, 1.3219, 0.8816, 0.748, 0.7293, 0.6506, 0.6386, 0.5837, 0.5487, 0.5324, 0.5305, 0.5288, 0.5413, 0.4971, 0.4806, 0.4692, 0.4324, 0.4205, 0.4227]
+    val_losses        : [1.5876, 1.545, 1.5358, 1.0373, 0.822, 0.7459, 0.8191, 0.7937, 0.9455, 0.8543, 0.7875, 0.7635, 0.8534, 0.915, 0.9191, 0.9992, 0.8044, 0.8856, 0.8546, 0.8358, 0.9216]
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.6861             0.7015    0.5651       0.7201           0.9385           0.9420
+6. Conv1d+LSTM    0.6668             0.7096    0.5361       0.7089           0.9306           0.9433
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4078167
+
+===== Сводная таблица метрик =====
+                Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+2. Deep BiLSTM    0.6861             0.7015    0.5651       0.7201           0.9385           0.9420
+6. Conv1d+LSTM    0.6668             0.7096    0.5361       0.7089           0.9306           0.9433
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4078167

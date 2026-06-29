@@ -1,0 +1,789 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/StarEmbed
+OUTPUT_DIR = /home/vkbaymakanov/results/results-4123779
+NUM_EPOCHS = 200 | PATIENCE = 20 | N_JOBS = 1 | STRATEGY = random_subset | EXPANSION_FACTOR = 1
+Classes: 7
+Train: 28921, Val: 4148
+sequences: 28921 кривых полной длины | STRATEGY=random_subset | EXPANSION_FACTOR=1
+
+=== Experiment: 1. Transformer+Linear | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerLinear | params=266,767 | input_dim=4
+Epoch 01/200 | train_loss=2.0264 | val_loss=1.9554 | 24.1s
+Epoch 02/200 | train_loss=1.9683 | val_loss=1.9546 | 15.6s
+Epoch 03/200 | train_loss=1.9576 | val_loss=1.9427 | 15.5s
+Epoch 04/200 | train_loss=1.9618 | val_loss=1.9473 | 15.5s
+Epoch 05/200 | train_loss=1.9505 | val_loss=1.9492 | 15.5s
+Epoch 06/200 | train_loss=1.9426 | val_loss=1.9280 | 15.5s
+Epoch 07/200 | train_loss=1.9090 | val_loss=1.9303 | 15.5s
+Epoch 08/200 | train_loss=1.9019 | val_loss=1.9233 | 15.5s
+Epoch 09/200 | train_loss=1.8545 | val_loss=1.8352 | 15.7s
+Epoch 10/200 | train_loss=1.7957 | val_loss=1.8072 | 15.5s
+Epoch 11/200 | train_loss=1.7543 | val_loss=1.8072 | 15.5s
+Epoch 12/200 | train_loss=1.7121 | val_loss=1.7849 | 15.7s
+Epoch 13/200 | train_loss=1.6765 | val_loss=1.7134 | 15.5s
+Epoch 14/200 | train_loss=1.6470 | val_loss=1.7554 | 15.6s
+Epoch 15/200 | train_loss=1.6008 | val_loss=1.6378 | 15.6s
+Epoch 16/200 | train_loss=1.5602 | val_loss=1.5753 | 15.5s
+Epoch 17/200 | train_loss=1.5069 | val_loss=1.6751 | 15.6s
+Epoch 18/200 | train_loss=1.4986 | val_loss=1.5151 | 15.6s
+Epoch 19/200 | train_loss=1.4603 | val_loss=1.5347 | 15.5s
+Epoch 20/200 | train_loss=1.4295 | val_loss=1.4716 | 15.7s
+Epoch 21/200 | train_loss=1.3930 | val_loss=1.4632 | 15.5s
+Epoch 22/200 | train_loss=1.3714 | val_loss=1.4793 | 15.5s
+Epoch 23/200 | train_loss=1.4110 | val_loss=1.4260 | 15.7s
+Epoch 24/200 | train_loss=1.3374 | val_loss=1.3894 | 15.5s
+Epoch 25/200 | train_loss=1.3127 | val_loss=1.3479 | 15.6s
+Epoch 26/200 | train_loss=1.2900 | val_loss=1.3555 | 15.7s
+Epoch 27/200 | train_loss=1.2914 | val_loss=1.3037 | 15.5s
+Epoch 28/200 | train_loss=1.2648 | val_loss=1.3401 | 15.6s
+Epoch 29/200 | train_loss=1.3142 | val_loss=1.4647 | 15.6s
+Epoch 30/200 | train_loss=1.2685 | val_loss=1.2654 | 15.6s
+Epoch 31/200 | train_loss=1.2355 | val_loss=1.3371 | 15.7s
+Epoch 32/200 | train_loss=1.2249 | val_loss=1.2524 | 15.6s
+Epoch 33/200 | train_loss=1.2246 | val_loss=1.2715 | 15.5s
+Epoch 34/200 | train_loss=1.2143 | val_loss=1.2584 | 15.7s
+Epoch 35/200 | train_loss=1.1958 | val_loss=1.2395 | 15.5s
+Epoch 36/200 | train_loss=1.1882 | val_loss=1.2775 | 15.5s
+Epoch 37/200 | train_loss=1.2197 | val_loss=1.2403 | 15.7s
+Epoch 38/200 | train_loss=1.1707 | val_loss=1.3486 | 15.5s
+Epoch 39/200 | train_loss=1.1811 | val_loss=1.2732 | 15.6s
+Epoch 40/200 | train_loss=1.1505 | val_loss=1.2976 | 15.7s
+Epoch 41/200 | train_loss=1.1965 | val_loss=1.2393 | 15.6s
+Epoch 42/200 | train_loss=1.1530 | val_loss=1.2168 | 15.6s
+Epoch 43/200 | train_loss=1.1325 | val_loss=1.1922 | 15.6s
+Epoch 44/200 | train_loss=1.1443 | val_loss=1.3394 | 15.5s
+Epoch 45/200 | train_loss=1.1514 | val_loss=1.1739 | 15.7s
+Epoch 46/200 | train_loss=1.1183 | val_loss=1.1779 | 15.6s
+Epoch 47/200 | train_loss=1.1056 | val_loss=1.2705 | 15.5s
+Epoch 48/200 | train_loss=1.1108 | val_loss=1.1975 | 15.7s
+Epoch 49/200 | train_loss=1.0907 | val_loss=1.2271 | 15.5s
+Epoch 50/200 | train_loss=1.1007 | val_loss=1.1929 | 15.6s
+Epoch 51/200 | train_loss=1.0720 | val_loss=1.1865 | 15.6s
+Epoch 52/200 | train_loss=1.0872 | val_loss=1.1690 | 15.5s
+Epoch 53/200 | train_loss=1.0775 | val_loss=1.2343 | 15.7s
+Epoch 54/200 | train_loss=1.0566 | val_loss=1.2419 | 15.6s
+Epoch 55/200 | train_loss=1.0811 | val_loss=1.2023 | 15.5s
+Epoch 56/200 | train_loss=1.0487 | val_loss=1.1961 | 15.7s
+Epoch 57/200 | train_loss=1.0463 | val_loss=1.1633 | 15.5s
+Epoch 58/200 | train_loss=1.0333 | val_loss=1.2153 | 15.5s
+Epoch 59/200 | train_loss=1.0542 | val_loss=1.2332 | 15.7s
+Epoch 60/200 | train_loss=1.0392 | val_loss=1.2216 | 15.5s
+Epoch 61/200 | train_loss=1.0257 | val_loss=1.2121 | 15.5s
+Epoch 62/200 | train_loss=1.0338 | val_loss=1.1831 | 15.7s
+Epoch 63/200 | train_loss=1.0068 | val_loss=1.2296 | 15.5s
+Epoch 64/200 | train_loss=1.0184 | val_loss=1.2050 | 15.6s
+Epoch 65/200 | train_loss=1.0140 | val_loss=1.2410 | 15.6s
+Epoch 66/200 | train_loss=1.0412 | val_loss=1.2701 | 15.5s
+Epoch 67/200 | train_loss=1.0197 | val_loss=1.2149 | 15.6s
+Epoch 68/200 | train_loss=0.9924 | val_loss=1.1891 | 15.6s
+Epoch 69/200 | train_loss=1.0037 | val_loss=1.1963 | 15.5s
+Epoch 70/200 | train_loss=0.9745 | val_loss=1.2365 | 15.7s
+Epoch 71/200 | train_loss=0.9931 | val_loss=1.1884 | 15.5s
+Epoch 72/200 | train_loss=0.9602 | val_loss=1.1391 | 15.6s
+Epoch 73/200 | train_loss=0.9845 | val_loss=1.2249 | 15.8s
+Epoch 74/200 | train_loss=0.9672 | val_loss=1.1529 | 15.5s
+Epoch 75/200 | train_loss=0.9531 | val_loss=1.1474 | 15.6s
+Epoch 76/200 | train_loss=0.9811 | val_loss=1.2361 | 15.6s
+Epoch 77/200 | train_loss=0.9501 | val_loss=1.2229 | 15.5s
+Epoch 78/200 | train_loss=0.9422 | val_loss=1.2041 | 15.6s
+Epoch 79/200 | train_loss=0.9486 | val_loss=1.1290 | 15.6s
+Epoch 80/200 | train_loss=0.9519 | val_loss=1.1614 | 15.5s
+Epoch 81/200 | train_loss=0.9162 | val_loss=1.1558 | 15.7s
+Epoch 82/200 | train_loss=0.9250 | val_loss=1.1765 | 15.6s
+Epoch 83/200 | train_loss=0.9152 | val_loss=1.2051 | 15.5s
+Epoch 84/200 | train_loss=0.9280 | val_loss=1.2057 | 15.7s
+Epoch 85/200 | train_loss=0.9016 | val_loss=1.1664 | 15.5s
+Epoch 86/200 | train_loss=0.9043 | val_loss=1.1399 | 15.6s
+Epoch 87/200 | train_loss=0.9041 | val_loss=1.2196 | 15.7s
+Epoch 88/200 | train_loss=0.9019 | val_loss=1.1058 | 15.5s
+Epoch 89/200 | train_loss=0.9101 | val_loss=1.1611 | 15.6s
+Epoch 90/200 | train_loss=0.9013 | val_loss=1.2229 | 15.6s
+Epoch 91/200 | train_loss=0.8909 | val_loss=1.2035 | 15.5s
+Epoch 92/200 | train_loss=0.8831 | val_loss=1.1737 | 15.7s
+Epoch 93/200 | train_loss=0.9019 | val_loss=1.2075 | 15.6s
+Epoch 94/200 | train_loss=0.8726 | val_loss=1.1450 | 15.5s
+Epoch 95/200 | train_loss=0.8751 | val_loss=1.1348 | 15.7s
+Epoch 96/200 | train_loss=0.8766 | val_loss=1.1283 | 15.6s
+Epoch 97/200 | train_loss=0.8677 | val_loss=1.1656 | 15.6s
+Epoch 98/200 | train_loss=0.8656 | val_loss=1.1365 | 15.7s
+Epoch 99/200 | train_loss=0.8582 | val_loss=1.1681 | 15.5s
+Epoch 100/200 | train_loss=0.8555 | val_loss=1.1866 | 15.6s
+Epoch 101/200 | train_loss=0.8445 | val_loss=1.1704 | 15.7s
+Epoch 102/200 | train_loss=0.8498 | val_loss=1.2137 | 15.5s
+Epoch 103/200 | train_loss=0.8341 | val_loss=1.1912 | 15.7s
+Epoch 104/200 | train_loss=0.8292 | val_loss=1.1586 | 15.6s
+Epoch 105/200 | train_loss=0.8231 | val_loss=1.1555 | 15.5s
+Epoch 106/200 | train_loss=0.8701 | val_loss=1.1245 | 15.7s
+Epoch 107/200 | train_loss=0.8483 | val_loss=1.2014 | 15.6s
+Epoch 108/200 | train_loss=0.8163 | val_loss=1.1354 | 15.5s
+Early stopping at epoch 108: best_val_loss=1.1058
+Restored best model from epoch 88 with val_loss=1.1058
+--- Metrics: 1. Transformer+Linear ---
+    Accuracy          : 0.6005
+    Balanced Accuracy : 0.5833
+    Macro F1          : 0.4494
+    Weighted F1       : 0.6449
+    ROC AUC (micro)   : 0.9003
+    ROC AUC (macro)   : 0.8768
+    best_epoch        : 88
+    best_val_loss     : 1.1058
+    train_losses      : [2.0264, 1.9683, 1.9576, 1.9618, 1.9505, 1.9426, 1.909, 1.9019, 1.8545, 1.7957, 1.7543, 1.7121, 1.6765, 1.647, 1.6008, 1.5602, 1.5069, 1.4986, 1.4603, 1.4295, 1.393, 1.3714, 1.411, 1.3374, 1.3127, 1.29, 1.2914, 1.2648, 1.3142, 1.2685, 1.2355, 1.2249, 1.2246, 1.2143, 1.1958, 1.1882, 1.2197, 1.1707, 1.1811, 1.1505, 1.1965, 1.153, 1.1325, 1.1443, 1.1514, 1.1183, 1.1056, 1.1108, 1.0907, 1.1007, 1.072, 1.0872, 1.0775, 1.0566, 1.0811, 1.0487, 1.0463, 1.0333, 1.0542, 1.0392, 1.0257, 1.0338, 1.0068, 1.0184, 1.014, 1.0412, 1.0197, 0.9924, 1.0037, 0.9745, 0.9931, 0.9602, 0.9845, 0.9672, 0.9531, 0.9811, 0.9501, 0.9422, 0.9486, 0.9519, 0.9162, 0.925, 0.9152, 0.928, 0.9016, 0.9043, 0.9041, 0.9019, 0.9101, 0.9013, 0.8909, 0.8831, 0.9019, 0.8726, 0.8751, 0.8766, 0.8677, 0.8656, 0.8582, 0.8555, 0.8445, 0.8498, 0.8341, 0.8292, 0.8231, 0.8701, 0.8483, 0.8163]
+    val_losses        : [1.9554, 1.9546, 1.9427, 1.9473, 1.9492, 1.928, 1.9303, 1.9233, 1.8352, 1.8072, 1.8072, 1.7849, 1.7134, 1.7554, 1.6378, 1.5753, 1.6751, 1.5151, 1.5347, 1.4716, 1.4632, 1.4793, 1.426, 1.3894, 1.3479, 1.3555, 1.3037, 1.3401, 1.4647, 1.2654, 1.3371, 1.2524, 1.2715, 1.2584, 1.2395, 1.2775, 1.2403, 1.3486, 1.2732, 1.2976, 1.2393, 1.2168, 1.1922, 1.3394, 1.1739, 1.1779, 1.2705, 1.1975, 1.2271, 1.1929, 1.1865, 1.169, 1.2343, 1.2419, 1.2023, 1.1961, 1.1633, 1.2153, 1.2332, 1.2216, 1.2121, 1.1831, 1.2296, 1.205, 1.241, 1.2701, 1.2149, 1.1891, 1.1963, 1.2365, 1.1884, 1.1391, 1.2249, 1.1529, 1.1474, 1.2361, 1.2229, 1.2041, 1.129, 1.1614, 1.1558, 1.1765, 1.2051, 1.2057, 1.1664, 1.1399, 1.2196, 1.1058, 1.1611, 1.2229, 1.2035, 1.1737, 1.2075, 1.145, 1.1348, 1.1283, 1.1656, 1.1365, 1.1681, 1.1866, 1.1704, 1.2137, 1.1912, 1.1586, 1.1555, 1.1245, 1.2014, 1.1354]
+
+===== Сводная таблица метрик =====
+                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear    0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+=== Experiment: 2. Deep Transformer | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerDeep | params=843,919 | input_dim=4
+Epoch 01/200 | train_loss=1.9762 | val_loss=1.9545 | 30.7s
+Epoch 02/200 | train_loss=1.9590 | val_loss=1.9471 | 30.9s
+Epoch 03/200 | train_loss=1.9539 | val_loss=1.9501 | 30.8s
+Epoch 04/200 | train_loss=1.9444 | val_loss=1.9402 | 30.9s
+Epoch 05/200 | train_loss=1.9416 | val_loss=1.9349 | 31.0s
+Epoch 06/200 | train_loss=1.9353 | val_loss=1.9443 | 30.9s
+Epoch 07/200 | train_loss=1.9335 | val_loss=1.9399 | 30.9s
+Epoch 08/200 | train_loss=1.9251 | val_loss=1.9415 | 31.0s
+Epoch 09/200 | train_loss=1.9198 | val_loss=1.9637 | 30.9s
+Epoch 10/200 | train_loss=1.9160 | val_loss=1.9254 | 30.9s
+Epoch 11/200 | train_loss=1.9026 | val_loss=1.9213 | 30.9s
+Epoch 12/200 | train_loss=1.8286 | val_loss=1.8335 | 30.9s
+Epoch 13/200 | train_loss=1.7225 | val_loss=1.6950 | 30.8s
+Epoch 14/200 | train_loss=1.6558 | val_loss=1.7036 | 30.9s
+Epoch 15/200 | train_loss=1.5903 | val_loss=1.6093 | 30.8s
+Epoch 16/200 | train_loss=1.5441 | val_loss=1.5184 | 30.8s
+Epoch 17/200 | train_loss=1.5230 | val_loss=1.5284 | 30.8s
+Epoch 18/200 | train_loss=1.4856 | val_loss=1.4558 | 30.9s
+Epoch 19/200 | train_loss=1.4685 | val_loss=1.4480 | 30.9s
+Epoch 20/200 | train_loss=1.4360 | val_loss=1.4351 | 30.8s
+Epoch 21/200 | train_loss=1.4253 | val_loss=1.3971 | 30.9s
+Epoch 22/200 | train_loss=1.3843 | val_loss=1.3904 | 30.9s
+Epoch 23/200 | train_loss=1.3745 | val_loss=1.3465 | 30.8s
+Epoch 24/200 | train_loss=1.3516 | val_loss=1.3764 | 30.9s
+Epoch 25/200 | train_loss=1.3365 | val_loss=1.4110 | 30.9s
+Epoch 26/200 | train_loss=1.3068 | val_loss=1.2986 | 30.8s
+Epoch 27/200 | train_loss=1.3184 | val_loss=1.3057 | 30.8s
+Epoch 28/200 | train_loss=1.2924 | val_loss=1.3122 | 30.9s
+Epoch 29/200 | train_loss=1.2563 | val_loss=1.2499 | 30.9s
+Epoch 30/200 | train_loss=1.2511 | val_loss=1.2278 | 30.9s
+Epoch 31/200 | train_loss=1.2463 | val_loss=1.2253 | 30.9s
+Epoch 32/200 | train_loss=1.2406 | val_loss=1.2368 | 30.9s
+Epoch 33/200 | train_loss=1.2364 | val_loss=1.2955 | 30.9s
+Epoch 34/200 | train_loss=1.2048 | val_loss=1.2225 | 30.9s
+Epoch 35/200 | train_loss=1.1819 | val_loss=1.1994 | 30.9s
+Epoch 36/200 | train_loss=1.1819 | val_loss=1.2059 | 30.9s
+Epoch 37/200 | train_loss=1.1959 | val_loss=1.2677 | 30.9s
+Epoch 38/200 | train_loss=1.1826 | val_loss=1.1647 | 30.9s
+Epoch 39/200 | train_loss=1.1545 | val_loss=1.2050 | 30.8s
+Epoch 40/200 | train_loss=1.1617 | val_loss=1.1614 | 30.8s
+Epoch 41/200 | train_loss=1.1377 | val_loss=1.1785 | 30.9s
+Epoch 42/200 | train_loss=1.1258 | val_loss=1.1365 | 30.8s
+Epoch 43/200 | train_loss=1.1356 | val_loss=1.1999 | 30.9s
+Epoch 44/200 | train_loss=1.1434 | val_loss=1.1671 | 30.8s
+Epoch 45/200 | train_loss=1.1176 | val_loss=1.1730 | 30.9s
+Epoch 46/200 | train_loss=1.1089 | val_loss=1.1346 | 30.8s
+Epoch 47/200 | train_loss=1.1020 | val_loss=1.1791 | 30.9s
+Epoch 48/200 | train_loss=1.1135 | val_loss=1.1251 | 30.9s
+Epoch 49/200 | train_loss=1.1189 | val_loss=1.1387 | 30.8s
+Epoch 50/200 | train_loss=1.0776 | val_loss=1.1746 | 30.9s
+Epoch 51/200 | train_loss=1.1062 | val_loss=1.2456 | 30.9s
+Epoch 52/200 | train_loss=1.0948 | val_loss=1.2166 | 30.9s
+Epoch 53/200 | train_loss=1.1294 | val_loss=1.1523 | 30.8s
+Epoch 54/200 | train_loss=1.0674 | val_loss=1.1040 | 30.9s
+Epoch 55/200 | train_loss=1.0641 | val_loss=1.1745 | 30.9s
+Epoch 56/200 | train_loss=1.0477 | val_loss=1.1079 | 30.9s
+Epoch 57/200 | train_loss=1.0527 | val_loss=1.1276 | 30.8s
+Epoch 58/200 | train_loss=1.0872 | val_loss=1.1048 | 30.9s
+Epoch 59/200 | train_loss=1.0358 | val_loss=1.1231 | 30.9s
+Epoch 60/200 | train_loss=1.0186 | val_loss=1.1267 | 30.9s
+Epoch 61/200 | train_loss=1.0382 | val_loss=1.1202 | 30.9s
+Epoch 62/200 | train_loss=1.0805 | val_loss=1.1497 | 30.9s
+Epoch 63/200 | train_loss=1.0191 | val_loss=1.0470 | 30.9s
+Epoch 64/200 | train_loss=1.0107 | val_loss=1.0699 | 30.9s
+Epoch 65/200 | train_loss=1.0064 | val_loss=1.1145 | 30.9s
+Epoch 66/200 | train_loss=1.0292 | val_loss=1.1753 | 30.9s
+Epoch 67/200 | train_loss=1.0209 | val_loss=1.0225 | 30.9s
+Epoch 68/200 | train_loss=0.9840 | val_loss=1.0614 | 30.9s
+Epoch 69/200 | train_loss=0.9942 | val_loss=1.0271 | 30.8s
+Epoch 70/200 | train_loss=0.9899 | val_loss=1.0188 | 30.9s
+Epoch 71/200 | train_loss=0.9931 | val_loss=1.1993 | 30.9s
+Epoch 72/200 | train_loss=0.9955 | val_loss=1.0733 | 30.9s
+Epoch 73/200 | train_loss=0.9811 | val_loss=1.0686 | 30.9s
+Epoch 74/200 | train_loss=0.9699 | val_loss=1.0384 | 30.9s
+Epoch 75/200 | train_loss=0.9557 | val_loss=1.0252 | 30.9s
+Epoch 76/200 | train_loss=0.9739 | val_loss=1.0659 | 30.8s
+Epoch 77/200 | train_loss=0.9458 | val_loss=1.0143 | 30.9s
+Epoch 78/200 | train_loss=0.9683 | val_loss=1.0646 | 30.9s
+Epoch 79/200 | train_loss=0.9676 | val_loss=1.0169 | 30.8s
+Epoch 80/200 | train_loss=0.9408 | val_loss=1.0257 | 30.9s
+Epoch 81/200 | train_loss=0.9443 | val_loss=0.9907 | 31.0s
+Epoch 82/200 | train_loss=0.9262 | val_loss=1.0436 | 30.9s
+Epoch 83/200 | train_loss=0.9465 | val_loss=1.0848 | 30.8s
+Epoch 84/200 | train_loss=0.9372 | val_loss=1.0580 | 30.8s
+Epoch 85/200 | train_loss=0.9425 | val_loss=1.1217 | 30.9s
+Epoch 86/200 | train_loss=0.9204 | val_loss=1.0129 | 31.0s
+Epoch 87/200 | train_loss=0.9260 | val_loss=0.9962 | 30.8s
+Epoch 88/200 | train_loss=0.9056 | val_loss=0.9935 | 30.9s
+Epoch 89/200 | train_loss=0.9142 | val_loss=1.0472 | 30.8s
+Epoch 90/200 | train_loss=0.9162 | val_loss=1.0589 | 30.8s
+Epoch 91/200 | train_loss=0.9344 | val_loss=1.0295 | 30.9s
+Epoch 92/200 | train_loss=0.9200 | val_loss=1.0280 | 30.9s
+Epoch 93/200 | train_loss=0.9002 | val_loss=1.1248 | 30.8s
+Epoch 94/200 | train_loss=0.9208 | val_loss=1.0175 | 30.9s
+Epoch 95/200 | train_loss=0.8955 | val_loss=1.0475 | 30.9s
+Epoch 96/200 | train_loss=0.8954 | val_loss=1.0709 | 30.7s
+Epoch 97/200 | train_loss=0.8940 | val_loss=0.9894 | 30.9s
+Epoch 98/200 | train_loss=0.8872 | val_loss=1.0390 | 30.9s
+Epoch 99/200 | train_loss=0.8953 | val_loss=1.0264 | 30.8s
+Epoch 100/200 | train_loss=0.8838 | val_loss=1.0838 | 30.9s
+Epoch 101/200 | train_loss=0.8929 | val_loss=0.9638 | 30.9s
+Epoch 102/200 | train_loss=0.8921 | val_loss=1.0112 | 30.9s
+Epoch 103/200 | train_loss=0.8853 | val_loss=1.0167 | 30.8s
+Epoch 104/200 | train_loss=0.8561 | val_loss=1.0649 | 30.9s
+Epoch 105/200 | train_loss=0.8845 | val_loss=1.0165 | 30.9s
+Epoch 106/200 | train_loss=0.8738 | val_loss=1.0504 | 30.9s
+Epoch 107/200 | train_loss=0.8852 | val_loss=0.9951 | 30.9s
+Epoch 108/200 | train_loss=0.8532 | val_loss=1.0313 | 31.3s
+Epoch 109/200 | train_loss=0.8625 | val_loss=1.0051 | 30.8s
+Epoch 110/200 | train_loss=0.8725 | val_loss=0.9669 | 30.8s
+Epoch 111/200 | train_loss=0.8574 | val_loss=0.9950 | 31.9s
+Epoch 112/200 | train_loss=0.8640 | val_loss=0.9875 | 30.8s
+Epoch 113/200 | train_loss=0.8504 | val_loss=0.9872 | 30.8s
+Epoch 114/200 | train_loss=0.8387 | val_loss=0.9881 | 30.9s
+Epoch 115/200 | train_loss=0.8480 | val_loss=1.0417 | 30.9s
+Epoch 116/200 | train_loss=0.8379 | val_loss=1.0161 | 30.8s
+Epoch 117/200 | train_loss=0.8303 | val_loss=1.0055 | 30.9s
+Epoch 118/200 | train_loss=0.8514 | val_loss=1.0295 | 30.9s
+Epoch 119/200 | train_loss=0.8347 | val_loss=0.9930 | 30.8s
+Epoch 120/200 | train_loss=0.8235 | val_loss=0.9790 | 30.8s
+Epoch 121/200 | train_loss=0.8452 | val_loss=1.0314 | 31.0s
+Early stopping at epoch 121: best_val_loss=0.9638
+Restored best model from epoch 101 with val_loss=0.9638
+--- Metrics: 2. Deep Transformer ---
+    Accuracy          : 0.6579
+    Balanced Accuracy : 0.6159
+    Macro F1          : 0.5015
+    Weighted F1       : 0.6913
+    ROC AUC (micro)   : 0.9179
+    ROC AUC (macro)   : 0.9004
+    best_epoch        : 101
+    best_val_loss     : 0.9638
+    train_losses      : [1.9762, 1.959, 1.9539, 1.9444, 1.9416, 1.9353, 1.9335, 1.9251, 1.9198, 1.916, 1.9026, 1.8286, 1.7225, 1.6558, 1.5903, 1.5441, 1.523, 1.4856, 1.4685, 1.436, 1.4253, 1.3843, 1.3745, 1.3516, 1.3365, 1.3068, 1.3184, 1.2924, 1.2563, 1.2511, 1.2463, 1.2406, 1.2364, 1.2048, 1.1819, 1.1819, 1.1959, 1.1826, 1.1545, 1.1617, 1.1377, 1.1258, 1.1356, 1.1434, 1.1176, 1.1089, 1.102, 1.1135, 1.1189, 1.0776, 1.1062, 1.0948, 1.1294, 1.0674, 1.0641, 1.0477, 1.0527, 1.0872, 1.0358, 1.0186, 1.0382, 1.0805, 1.0191, 1.0107, 1.0064, 1.0292, 1.0209, 0.984, 0.9942, 0.9899, 0.9931, 0.9955, 0.9811, 0.9699, 0.9557, 0.9739, 0.9458, 0.9683, 0.9676, 0.9408, 0.9443, 0.9262, 0.9465, 0.9372, 0.9425, 0.9204, 0.926, 0.9056, 0.9142, 0.9162, 0.9344, 0.92, 0.9002, 0.9208, 0.8955, 0.8954, 0.894, 0.8872, 0.8953, 0.8838, 0.8929, 0.8921, 0.8853, 0.8561, 0.8845, 0.8738, 0.8852, 0.8532, 0.8625, 0.8725, 0.8574, 0.864, 0.8504, 0.8387, 0.848, 0.8379, 0.8303, 0.8514, 0.8347, 0.8235, 0.8452]
+    val_losses        : [1.9545, 1.9471, 1.9501, 1.9402, 1.9349, 1.9443, 1.9399, 1.9415, 1.9637, 1.9254, 1.9213, 1.8335, 1.695, 1.7036, 1.6093, 1.5184, 1.5284, 1.4558, 1.448, 1.4351, 1.3971, 1.3904, 1.3465, 1.3764, 1.411, 1.2986, 1.3057, 1.3122, 1.2499, 1.2278, 1.2253, 1.2368, 1.2955, 1.2225, 1.1994, 1.2059, 1.2677, 1.1647, 1.205, 1.1614, 1.1785, 1.1365, 1.1999, 1.1671, 1.173, 1.1346, 1.1791, 1.1251, 1.1387, 1.1746, 1.2456, 1.2166, 1.1523, 1.104, 1.1745, 1.1079, 1.1276, 1.1048, 1.1231, 1.1267, 1.1202, 1.1497, 1.047, 1.0699, 1.1145, 1.1753, 1.0225, 1.0614, 1.0271, 1.0188, 1.1993, 1.0733, 1.0686, 1.0384, 1.0252, 1.0659, 1.0143, 1.0646, 1.0169, 1.0257, 0.9907, 1.0436, 1.0848, 1.058, 1.1217, 1.0129, 0.9962, 0.9935, 1.0472, 1.0589, 1.0295, 1.028, 1.1248, 1.0175, 1.0475, 1.0709, 0.9894, 1.039, 1.0264, 1.0838, 0.9638, 1.0112, 1.0167, 1.0649, 1.0165, 1.0504, 0.9951, 1.0313, 1.0051, 0.9669, 0.995, 0.9875, 0.9872, 0.9881, 1.0417, 1.0161, 1.0055, 1.0295, 0.993, 0.979, 1.0314]
+
+===== Сводная таблица метрик =====
+                       Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear    0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer      0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+=== Experiment: 3. Deep Transformer GELU | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=1024 ===
+Model: TransformerDeep | params=843,919 | input_dim=4
+Epoch 01/200 | train_loss=1.9637 | val_loss=1.9596 | 30.9s
+Epoch 02/200 | train_loss=1.9531 | val_loss=1.9407 | 30.9s
+Epoch 03/200 | train_loss=1.9518 | val_loss=1.9507 | 31.0s
+Epoch 04/200 | train_loss=1.9486 | val_loss=1.9427 | 31.0s
+Epoch 05/200 | train_loss=1.9422 | val_loss=1.9347 | 30.9s
+Epoch 06/200 | train_loss=1.9407 | val_loss=1.9342 | 31.0s
+Epoch 07/200 | train_loss=1.9406 | val_loss=1.9396 | 31.0s
+Epoch 08/200 | train_loss=1.9339 | val_loss=1.9338 | 31.0s
+Epoch 09/200 | train_loss=1.9307 | val_loss=1.9326 | 31.0s
+Epoch 10/200 | train_loss=1.9221 | val_loss=1.9306 | 31.0s
+Epoch 11/200 | train_loss=1.9026 | val_loss=1.8917 | 31.0s
+Epoch 12/200 | train_loss=1.8261 | val_loss=1.7748 | 30.9s
+Epoch 13/200 | train_loss=1.6874 | val_loss=1.6094 | 31.0s
+Epoch 14/200 | train_loss=1.6236 | val_loss=1.5372 | 31.0s
+Epoch 15/200 | train_loss=1.5211 | val_loss=1.4926 | 30.9s
+Epoch 16/200 | train_loss=1.4694 | val_loss=1.3956 | 31.1s
+Epoch 17/200 | train_loss=1.4549 | val_loss=1.4082 | 31.0s
+Epoch 18/200 | train_loss=1.3947 | val_loss=1.4041 | 30.9s
+Epoch 19/200 | train_loss=1.3694 | val_loss=1.3504 | 31.0s
+Epoch 20/200 | train_loss=1.3388 | val_loss=1.3443 | 31.0s
+Epoch 21/200 | train_loss=1.3236 | val_loss=1.3040 | 30.9s
+Epoch 22/200 | train_loss=1.2996 | val_loss=1.2796 | 30.9s
+Epoch 23/200 | train_loss=1.2973 | val_loss=1.2461 | 30.9s
+Epoch 24/200 | train_loss=1.2575 | val_loss=1.2667 | 31.0s
+Epoch 25/200 | train_loss=1.2574 | val_loss=1.2083 | 30.9s
+Epoch 26/200 | train_loss=1.2351 | val_loss=1.2255 | 31.0s
+Epoch 27/200 | train_loss=1.2247 | val_loss=1.2247 | 31.1s
+Epoch 28/200 | train_loss=1.2117 | val_loss=1.2178 | 31.0s
+Epoch 29/200 | train_loss=1.1835 | val_loss=1.1715 | 30.9s
+Epoch 30/200 | train_loss=1.2388 | val_loss=1.1926 | 31.0s
+Epoch 31/200 | train_loss=1.1896 | val_loss=1.1842 | 31.0s
+Epoch 32/200 | train_loss=1.1622 | val_loss=1.2109 | 30.9s
+Epoch 33/200 | train_loss=1.1569 | val_loss=1.1483 | 31.0s
+Epoch 34/200 | train_loss=1.1577 | val_loss=1.1539 | 31.0s
+Epoch 35/200 | train_loss=1.1577 | val_loss=1.1264 | 30.9s
+Epoch 36/200 | train_loss=1.1277 | val_loss=1.1098 | 30.9s
+Epoch 37/200 | train_loss=1.1493 | val_loss=1.1997 | 31.0s
+Epoch 38/200 | train_loss=1.1430 | val_loss=1.1374 | 30.9s
+Epoch 39/200 | train_loss=1.1172 | val_loss=1.0806 | 30.9s
+Epoch 40/200 | train_loss=1.0844 | val_loss=1.0905 | 31.0s
+Epoch 41/200 | train_loss=1.1041 | val_loss=1.1028 | 30.9s
+Epoch 42/200 | train_loss=1.0930 | val_loss=1.0609 | 30.9s
+Epoch 43/200 | train_loss=1.0880 | val_loss=1.1575 | 30.9s
+Epoch 44/200 | train_loss=1.0719 | val_loss=1.0924 | 31.0s
+Epoch 45/200 | train_loss=1.0641 | val_loss=1.1077 | 30.9s
+Epoch 46/200 | train_loss=1.0784 | val_loss=1.0692 | 30.9s
+Epoch 47/200 | train_loss=1.0661 | val_loss=1.0770 | 31.0s
+Epoch 48/200 | train_loss=1.0638 | val_loss=1.0786 | 30.9s
+Epoch 49/200 | train_loss=1.0932 | val_loss=1.0697 | 31.0s
+Epoch 50/200 | train_loss=1.0541 | val_loss=1.0637 | 31.0s
+Epoch 51/200 | train_loss=1.0201 | val_loss=1.0270 | 31.0s
+Epoch 52/200 | train_loss=1.0255 | val_loss=1.0392 | 30.9s
+Epoch 53/200 | train_loss=1.0179 | val_loss=1.0456 | 31.0s
+Epoch 54/200 | train_loss=1.0149 | val_loss=1.0900 | 31.0s
+Epoch 55/200 | train_loss=1.0133 | val_loss=1.0757 | 30.9s
+Epoch 56/200 | train_loss=1.0090 | val_loss=1.0565 | 30.9s
+Epoch 57/200 | train_loss=1.0151 | val_loss=1.0226 | 31.0s
+Epoch 58/200 | train_loss=1.0038 | val_loss=1.0150 | 30.8s
+Epoch 59/200 | train_loss=1.0133 | val_loss=1.0593 | 30.8s
+Epoch 60/200 | train_loss=0.9895 | val_loss=1.0343 | 30.9s
+Epoch 61/200 | train_loss=0.9792 | val_loss=1.0606 | 31.0s
+Epoch 62/200 | train_loss=0.9890 | val_loss=1.0454 | 31.0s
+Epoch 63/200 | train_loss=0.9759 | val_loss=1.0738 | 31.0s
+Epoch 64/200 | train_loss=0.9940 | val_loss=1.0592 | 31.1s
+Epoch 65/200 | train_loss=0.9883 | val_loss=1.0621 | 31.0s
+Epoch 66/200 | train_loss=0.9774 | val_loss=1.0176 | 30.9s
+Epoch 67/200 | train_loss=0.9526 | val_loss=1.0303 | 31.0s
+Epoch 68/200 | train_loss=0.9472 | val_loss=0.9892 | 30.9s
+Epoch 69/200 | train_loss=0.9578 | val_loss=1.0015 | 30.9s
+Epoch 70/200 | train_loss=0.9707 | val_loss=0.9882 | 30.9s
+Epoch 71/200 | train_loss=0.9533 | val_loss=1.0032 | 31.0s
+Epoch 72/200 | train_loss=0.9375 | val_loss=0.9836 | 30.8s
+Epoch 73/200 | train_loss=0.9331 | val_loss=0.9561 | 30.9s
+Epoch 74/200 | train_loss=0.9405 | val_loss=0.9541 | 31.0s
+Epoch 75/200 | train_loss=0.9203 | val_loss=1.0064 | 30.9s
+Epoch 76/200 | train_loss=0.9305 | val_loss=0.9903 | 30.9s
+Epoch 77/200 | train_loss=0.9124 | val_loss=0.9652 | 31.0s
+Epoch 78/200 | train_loss=0.9300 | val_loss=0.9804 | 30.9s
+Epoch 79/200 | train_loss=0.9248 | val_loss=0.9670 | 30.9s
+Epoch 80/200 | train_loss=0.9144 | val_loss=0.9912 | 31.0s
+Epoch 81/200 | train_loss=0.8974 | val_loss=0.9351 | 31.0s
+Epoch 82/200 | train_loss=0.9171 | val_loss=0.9739 | 30.9s
+Epoch 83/200 | train_loss=0.8907 | val_loss=0.9533 | 30.8s
+Epoch 84/200 | train_loss=0.9098 | val_loss=0.9487 | 30.9s
+Epoch 85/200 | train_loss=0.8982 | val_loss=0.9276 | 30.9s
+Epoch 86/200 | train_loss=0.8936 | val_loss=0.9229 | 30.9s
+Epoch 87/200 | train_loss=0.8857 | val_loss=0.9472 | 30.9s
+Epoch 88/200 | train_loss=0.8764 | val_loss=0.9338 | 30.9s
+Epoch 89/200 | train_loss=0.8792 | val_loss=0.9621 | 30.9s
+Epoch 90/200 | train_loss=0.9076 | val_loss=0.9548 | 31.0s
+Epoch 91/200 | train_loss=0.8721 | val_loss=0.9895 | 30.9s
+Epoch 92/200 | train_loss=0.8761 | val_loss=0.9796 | 30.9s
+Epoch 93/200 | train_loss=0.8915 | val_loss=0.9362 | 31.0s
+Epoch 94/200 | train_loss=0.8797 | val_loss=0.9593 | 30.9s
+Epoch 95/200 | train_loss=0.8635 | val_loss=0.9145 | 30.9s
+Epoch 96/200 | train_loss=0.8624 | val_loss=0.9241 | 30.9s
+Epoch 97/200 | train_loss=0.8480 | val_loss=0.9623 | 30.9s
+Epoch 98/200 | train_loss=0.8589 | val_loss=0.9309 | 30.9s
+Epoch 99/200 | train_loss=0.8494 | val_loss=0.9369 | 30.9s
+Epoch 100/200 | train_loss=0.8416 | val_loss=0.9327 | 31.0s
+Epoch 101/200 | train_loss=0.8593 | val_loss=0.9509 | 31.0s
+Epoch 102/200 | train_loss=0.8548 | val_loss=0.9393 | 30.9s
+Epoch 103/200 | train_loss=0.8430 | val_loss=0.9238 | 30.9s
+Epoch 104/200 | train_loss=0.8466 | val_loss=0.9457 | 31.0s
+Epoch 105/200 | train_loss=0.8389 | val_loss=0.9140 | 30.9s
+Epoch 106/200 | train_loss=0.8304 | val_loss=0.9265 | 30.9s
+Epoch 107/200 | train_loss=0.8226 | val_loss=0.9197 | 30.9s
+Epoch 108/200 | train_loss=0.8296 | val_loss=0.9531 | 30.9s
+Epoch 109/200 | train_loss=0.8288 | val_loss=0.9459 | 30.9s
+Epoch 110/200 | train_loss=0.8224 | val_loss=0.9351 | 31.0s
+Epoch 111/200 | train_loss=0.8197 | val_loss=0.9079 | 30.9s
+Epoch 112/200 | train_loss=0.8265 | val_loss=0.9052 | 30.9s
+Epoch 113/200 | train_loss=0.8215 | val_loss=0.9093 | 30.9s
+Epoch 114/200 | train_loss=0.8037 | val_loss=0.9085 | 31.0s
+Epoch 115/200 | train_loss=0.8029 | val_loss=0.9303 | 30.9s
+Epoch 116/200 | train_loss=0.8012 | val_loss=0.9313 | 30.9s
+Epoch 117/200 | train_loss=0.8264 | val_loss=0.9447 | 31.0s
+Epoch 118/200 | train_loss=0.8140 | val_loss=0.9841 | 31.0s
+Epoch 119/200 | train_loss=0.8078 | val_loss=0.9086 | 30.9s
+Epoch 120/200 | train_loss=0.8025 | val_loss=0.9236 | 31.0s
+Epoch 121/200 | train_loss=0.7975 | val_loss=0.9223 | 31.0s
+Epoch 122/200 | train_loss=0.7927 | val_loss=0.9137 | 30.9s
+Epoch 123/200 | train_loss=0.7818 | val_loss=0.9337 | 30.9s
+Epoch 124/200 | train_loss=0.7831 | val_loss=0.9200 | 31.0s
+Epoch 125/200 | train_loss=0.7810 | val_loss=0.9264 | 30.8s
+Epoch 126/200 | train_loss=0.7993 | val_loss=0.9435 | 30.9s
+Epoch 127/200 | train_loss=0.7822 | val_loss=0.9231 | 30.9s
+Epoch 128/200 | train_loss=0.7948 | val_loss=0.9648 | 30.9s
+Epoch 129/200 | train_loss=0.7768 | val_loss=0.9232 | 30.9s
+Epoch 130/200 | train_loss=0.7794 | val_loss=0.9256 | 31.0s
+Epoch 131/200 | train_loss=0.7839 | val_loss=0.9210 | 31.0s
+Epoch 132/200 | train_loss=0.7841 | val_loss=0.9185 | 30.9s
+Early stopping at epoch 132: best_val_loss=0.9052
+Restored best model from epoch 112 with val_loss=0.9052
+--- Metrics: 3. Deep Transformer GELU ---
+    Accuracy          : 0.6866
+    Balanced Accuracy : 0.6561
+    Macro F1          : 0.5429
+    Weighted F1       : 0.7215
+    ROC AUC (micro)   : 0.9326
+    ROC AUC (macro)   : 0.9191
+    best_epoch        : 112
+    best_val_loss     : 0.9052
+    train_losses      : [1.9637, 1.9531, 1.9518, 1.9486, 1.9422, 1.9407, 1.9406, 1.9339, 1.9307, 1.9221, 1.9026, 1.8261, 1.6874, 1.6236, 1.5211, 1.4694, 1.4549, 1.3947, 1.3694, 1.3388, 1.3236, 1.2996, 1.2973, 1.2575, 1.2574, 1.2351, 1.2247, 1.2117, 1.1835, 1.2388, 1.1896, 1.1622, 1.1569, 1.1577, 1.1577, 1.1277, 1.1493, 1.143, 1.1172, 1.0844, 1.1041, 1.093, 1.088, 1.0719, 1.0641, 1.0784, 1.0661, 1.0638, 1.0932, 1.0541, 1.0201, 1.0255, 1.0179, 1.0149, 1.0133, 1.009, 1.0151, 1.0038, 1.0133, 0.9895, 0.9792, 0.989, 0.9759, 0.994, 0.9883, 0.9774, 0.9526, 0.9472, 0.9578, 0.9707, 0.9533, 0.9375, 0.9331, 0.9405, 0.9203, 0.9305, 0.9124, 0.93, 0.9248, 0.9144, 0.8974, 0.9171, 0.8907, 0.9098, 0.8982, 0.8936, 0.8857, 0.8764, 0.8792, 0.9076, 0.8721, 0.8761, 0.8915, 0.8797, 0.8635, 0.8624, 0.848, 0.8589, 0.8494, 0.8416, 0.8593, 0.8548, 0.843, 0.8466, 0.8389, 0.8304, 0.8226, 0.8296, 0.8288, 0.8224, 0.8197, 0.8265, 0.8215, 0.8037, 0.8029, 0.8012, 0.8264, 0.814, 0.8078, 0.8025, 0.7975, 0.7927, 0.7818, 0.7831, 0.781, 0.7993, 0.7822, 0.7948, 0.7768, 0.7794, 0.7839, 0.7841]
+    val_losses        : [1.9596, 1.9407, 1.9507, 1.9427, 1.9347, 1.9342, 1.9396, 1.9338, 1.9326, 1.9306, 1.8917, 1.7748, 1.6094, 1.5372, 1.4926, 1.3956, 1.4082, 1.4041, 1.3504, 1.3443, 1.304, 1.2796, 1.2461, 1.2667, 1.2083, 1.2255, 1.2247, 1.2178, 1.1715, 1.1926, 1.1842, 1.2109, 1.1483, 1.1539, 1.1264, 1.1098, 1.1997, 1.1374, 1.0806, 1.0905, 1.1028, 1.0609, 1.1575, 1.0924, 1.1077, 1.0692, 1.077, 1.0786, 1.0697, 1.0637, 1.027, 1.0392, 1.0456, 1.09, 1.0757, 1.0565, 1.0226, 1.015, 1.0593, 1.0343, 1.0606, 1.0454, 1.0738, 1.0592, 1.0621, 1.0176, 1.0303, 0.9892, 1.0015, 0.9882, 1.0032, 0.9836, 0.9561, 0.9541, 1.0064, 0.9903, 0.9652, 0.9804, 0.967, 0.9912, 0.9351, 0.9739, 0.9533, 0.9487, 0.9276, 0.9229, 0.9472, 0.9338, 0.9621, 0.9548, 0.9895, 0.9796, 0.9362, 0.9593, 0.9145, 0.9241, 0.9623, 0.9309, 0.9369, 0.9327, 0.9509, 0.9393, 0.9238, 0.9457, 0.914, 0.9265, 0.9197, 0.9531, 0.9459, 0.9351, 0.9079, 0.9052, 0.9093, 0.9085, 0.9303, 0.9313, 0.9447, 0.9841, 0.9086, 0.9236, 0.9223, 0.9137, 0.9337, 0.92, 0.9264, 0.9435, 0.9231, 0.9648, 0.9232, 0.9256, 0.921, 0.9185]
+
+===== Сводная таблица метрик =====
+                          Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear       0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer         0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU    0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+BATCH_SIZE_OVERRIDE = 768
+
+=== Experiment: 4. Deep Transformer wide-head | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: TransformerDeep | params=1,977,999 | input_dim=4
+Epoch 01/200 | train_loss=1.9568 | val_loss=1.9453 | 30.3s
+Epoch 02/200 | train_loss=1.9485 | val_loss=1.9436 | 30.7s
+Epoch 03/200 | train_loss=1.9485 | val_loss=1.9395 | 30.5s
+Epoch 04/200 | train_loss=1.9404 | val_loss=1.9492 | 30.4s
+Epoch 05/200 | train_loss=1.9379 | val_loss=1.9410 | 30.6s
+Epoch 06/200 | train_loss=1.9344 | val_loss=1.9266 | 30.5s
+Epoch 07/200 | train_loss=1.9202 | val_loss=1.9046 | 30.5s
+Epoch 08/200 | train_loss=1.8612 | val_loss=1.7962 | 30.5s
+Epoch 09/200 | train_loss=1.7349 | val_loss=1.7489 | 30.5s
+Epoch 10/200 | train_loss=1.6577 | val_loss=1.5860 | 30.4s
+Epoch 11/200 | train_loss=1.5430 | val_loss=1.5512 | 30.5s
+Epoch 12/200 | train_loss=1.4815 | val_loss=1.4571 | 30.5s
+Epoch 13/200 | train_loss=1.4652 | val_loss=1.4057 | 30.5s
+Epoch 14/200 | train_loss=1.3966 | val_loss=1.3571 | 30.5s
+Epoch 15/200 | train_loss=1.3777 | val_loss=1.3733 | 30.5s
+Epoch 16/200 | train_loss=1.3229 | val_loss=1.3343 | 30.5s
+Epoch 17/200 | train_loss=1.2983 | val_loss=1.2722 | 30.4s
+Epoch 18/200 | train_loss=1.2875 | val_loss=1.3050 | 30.5s
+Epoch 19/200 | train_loss=1.2683 | val_loss=1.2415 | 30.5s
+Epoch 20/200 | train_loss=1.2903 | val_loss=1.2765 | 30.4s
+Epoch 21/200 | train_loss=1.2684 | val_loss=1.3388 | 30.5s
+Epoch 22/200 | train_loss=1.2393 | val_loss=1.2282 | 30.5s
+Epoch 23/200 | train_loss=1.2192 | val_loss=1.2204 | 30.4s
+Epoch 24/200 | train_loss=1.2038 | val_loss=1.2100 | 30.5s
+Epoch 25/200 | train_loss=1.2172 | val_loss=1.2108 | 30.9s
+Epoch 26/200 | train_loss=1.1822 | val_loss=1.2164 | 30.5s
+Epoch 27/200 | train_loss=1.1685 | val_loss=1.1772 | 30.4s
+Epoch 28/200 | train_loss=1.1819 | val_loss=1.1880 | 30.5s
+Epoch 29/200 | train_loss=1.1657 | val_loss=1.1704 | 30.5s
+Epoch 30/200 | train_loss=1.1494 | val_loss=1.1941 | 30.4s
+Epoch 31/200 | train_loss=1.1325 | val_loss=1.1401 | 30.5s
+Epoch 32/200 | train_loss=1.1493 | val_loss=1.1912 | 30.5s
+Epoch 33/200 | train_loss=1.1072 | val_loss=1.1395 | 30.4s
+Epoch 34/200 | train_loss=1.1078 | val_loss=1.1296 | 30.5s
+Epoch 35/200 | train_loss=1.1118 | val_loss=1.1306 | 30.5s
+Epoch 36/200 | train_loss=1.0889 | val_loss=1.1155 | 30.4s
+Epoch 37/200 | train_loss=1.1133 | val_loss=1.1546 | 30.4s
+Epoch 38/200 | train_loss=1.0884 | val_loss=1.1648 | 30.5s
+Epoch 39/200 | train_loss=1.0820 | val_loss=1.1109 | 30.5s
+Epoch 40/200 | train_loss=1.0734 | val_loss=1.1746 | 30.4s
+Epoch 41/200 | train_loss=1.0514 | val_loss=1.1166 | 30.5s
+Epoch 42/200 | train_loss=1.0436 | val_loss=1.0724 | 30.5s
+Epoch 43/200 | train_loss=1.0549 | val_loss=1.0691 | 30.4s
+Epoch 44/200 | train_loss=1.0145 | val_loss=1.1215 | 30.4s
+Epoch 45/200 | train_loss=1.0388 | val_loss=1.1208 | 30.5s
+Epoch 46/200 | train_loss=1.0391 | val_loss=1.0898 | 30.4s
+Epoch 47/200 | train_loss=1.0291 | val_loss=1.1713 | 30.4s
+Epoch 48/200 | train_loss=1.0107 | val_loss=1.0835 | 30.5s
+Epoch 49/200 | train_loss=1.0029 | val_loss=1.1095 | 30.4s
+Epoch 50/200 | train_loss=1.0072 | val_loss=1.0659 | 30.4s
+Epoch 51/200 | train_loss=0.9873 | val_loss=1.1010 | 30.5s
+Epoch 52/200 | train_loss=0.9778 | val_loss=1.1028 | 30.5s
+Epoch 53/200 | train_loss=0.9619 | val_loss=1.1429 | 30.4s
+Epoch 54/200 | train_loss=1.0056 | val_loss=1.0755 | 30.5s
+Epoch 55/200 | train_loss=0.9579 | val_loss=1.0905 | 30.5s
+Epoch 56/200 | train_loss=0.9568 | val_loss=1.0306 | 30.4s
+Epoch 57/200 | train_loss=0.9463 | val_loss=1.0535 | 30.4s
+Epoch 58/200 | train_loss=0.9572 | val_loss=1.0778 | 30.5s
+Epoch 59/200 | train_loss=0.9459 | val_loss=1.0604 | 30.4s
+Epoch 60/200 | train_loss=0.9387 | val_loss=1.1141 | 30.4s
+Epoch 61/200 | train_loss=0.9438 | val_loss=1.0784 | 30.5s
+Epoch 62/200 | train_loss=0.9261 | val_loss=1.1014 | 30.4s
+Epoch 63/200 | train_loss=0.9152 | val_loss=1.1359 | 30.4s
+Epoch 64/200 | train_loss=0.9291 | val_loss=1.1850 | 30.5s
+Epoch 65/200 | train_loss=0.9268 | val_loss=1.1094 | 30.5s
+Epoch 66/200 | train_loss=0.9279 | val_loss=1.1070 | 30.4s
+Epoch 67/200 | train_loss=0.9051 | val_loss=1.0777 | 30.4s
+Epoch 68/200 | train_loss=0.8945 | val_loss=1.1552 | 30.5s
+Epoch 69/200 | train_loss=0.9073 | val_loss=1.1184 | 30.4s
+Epoch 70/200 | train_loss=0.9000 | val_loss=1.0827 | 30.4s
+Epoch 71/200 | train_loss=0.8826 | val_loss=1.1591 | 30.5s
+Epoch 72/200 | train_loss=0.8955 | val_loss=1.1606 | 30.4s
+Epoch 73/200 | train_loss=0.8706 | val_loss=1.1655 | 30.4s
+Epoch 74/200 | train_loss=0.8669 | val_loss=1.0901 | 30.5s
+Epoch 75/200 | train_loss=0.8807 | val_loss=1.0670 | 30.5s
+Epoch 76/200 | train_loss=0.8551 | val_loss=1.1083 | 30.4s
+Early stopping at epoch 76: best_val_loss=1.0306
+Restored best model from epoch 56 with val_loss=1.0306
+--- Metrics: 4. Deep Transformer wide-head ---
+    Accuracy          : 0.6237
+    Balanced Accuracy : 0.6081
+    Macro F1          : 0.4845
+    Weighted F1       : 0.6768
+    ROC AUC (micro)   : 0.9116
+    ROC AUC (macro)   : 0.9034
+    best_epoch        : 56
+    best_val_loss     : 1.0306
+    train_losses      : [1.9568, 1.9485, 1.9485, 1.9404, 1.9379, 1.9344, 1.9202, 1.8612, 1.7349, 1.6577, 1.543, 1.4815, 1.4652, 1.3966, 1.3777, 1.3229, 1.2983, 1.2875, 1.2683, 1.2903, 1.2684, 1.2393, 1.2192, 1.2038, 1.2172, 1.1822, 1.1685, 1.1819, 1.1657, 1.1494, 1.1325, 1.1493, 1.1072, 1.1078, 1.1118, 1.0889, 1.1133, 1.0884, 1.082, 1.0734, 1.0514, 1.0436, 1.0549, 1.0145, 1.0388, 1.0391, 1.0291, 1.0107, 1.0029, 1.0072, 0.9873, 0.9778, 0.9619, 1.0056, 0.9579, 0.9568, 0.9463, 0.9572, 0.9459, 0.9387, 0.9438, 0.9261, 0.9152, 0.9291, 0.9268, 0.9279, 0.9051, 0.8945, 0.9073, 0.9, 0.8826, 0.8955, 0.8706, 0.8669, 0.8807, 0.8551]
+    val_losses        : [1.9453, 1.9436, 1.9395, 1.9492, 1.941, 1.9266, 1.9046, 1.7962, 1.7489, 1.586, 1.5512, 1.4571, 1.4057, 1.3571, 1.3733, 1.3343, 1.2722, 1.305, 1.2415, 1.2765, 1.3388, 1.2282, 1.2204, 1.21, 1.2108, 1.2164, 1.1772, 1.188, 1.1704, 1.1941, 1.1401, 1.1912, 1.1395, 1.1296, 1.1306, 1.1155, 1.1546, 1.1648, 1.1109, 1.1746, 1.1166, 1.0724, 1.0691, 1.1215, 1.1208, 1.0898, 1.1713, 1.0835, 1.1095, 1.0659, 1.101, 1.1028, 1.1429, 1.0755, 1.0905, 1.0306, 1.0535, 1.0778, 1.0604, 1.1141, 1.0784, 1.1014, 1.1359, 1.185, 1.1094, 1.107, 1.0777, 1.1552, 1.1184, 1.0827, 1.1591, 1.1606, 1.1655, 1.0901, 1.067, 1.1083]
+
+===== Сводная таблица метрик =====
+                               Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear            0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer              0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU         0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+4. Deep Transformer wide-head    0.6237             0.6081    0.4845       0.6768           0.9116           0.9034
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+=== Experiment: 5. Deep Transformer GELU wide-head | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: TransformerDeep | params=1,977,999 | input_dim=4
+Epoch 01/200 | train_loss=1.9489 | val_loss=1.9465 | 30.4s
+Epoch 02/200 | train_loss=1.9469 | val_loss=1.9445 | 30.6s
+Epoch 03/200 | train_loss=1.9424 | val_loss=1.9391 | 30.5s
+Epoch 04/200 | train_loss=1.9403 | val_loss=1.9328 | 30.5s
+Epoch 05/200 | train_loss=1.9329 | val_loss=1.9411 | 30.6s
+Epoch 06/200 | train_loss=1.9214 | val_loss=1.9181 | 30.7s
+Epoch 07/200 | train_loss=1.8488 | val_loss=1.8303 | 30.5s
+Epoch 08/200 | train_loss=1.7502 | val_loss=1.7238 | 30.6s
+Epoch 09/200 | train_loss=1.6290 | val_loss=1.5484 | 30.6s
+Epoch 10/200 | train_loss=1.5706 | val_loss=1.4668 | 30.6s
+Epoch 11/200 | train_loss=1.5168 | val_loss=1.5375 | 30.5s
+Epoch 12/200 | train_loss=1.4585 | val_loss=1.3510 | 30.6s
+Epoch 13/200 | train_loss=1.3739 | val_loss=1.3396 | 30.5s
+Epoch 14/200 | train_loss=1.3644 | val_loss=1.2961 | 30.5s
+Epoch 15/200 | train_loss=1.3583 | val_loss=1.4143 | 30.6s
+Epoch 16/200 | train_loss=1.3199 | val_loss=1.2691 | 30.5s
+Epoch 17/200 | train_loss=1.2910 | val_loss=1.2723 | 30.5s
+Epoch 18/200 | train_loss=1.2814 | val_loss=1.2767 | 30.5s
+Epoch 19/200 | train_loss=1.2489 | val_loss=1.3262 | 30.5s
+Epoch 20/200 | train_loss=1.2511 | val_loss=1.2068 | 30.5s
+Epoch 21/200 | train_loss=1.2366 | val_loss=1.2119 | 30.5s
+Epoch 22/200 | train_loss=1.2068 | val_loss=1.1725 | 30.6s
+Epoch 23/200 | train_loss=1.1809 | val_loss=1.1545 | 30.5s
+Epoch 24/200 | train_loss=1.1615 | val_loss=1.1825 | 30.5s
+Epoch 25/200 | train_loss=1.1362 | val_loss=1.1480 | 30.6s
+Epoch 26/200 | train_loss=1.1697 | val_loss=1.1409 | 30.5s
+Epoch 27/200 | train_loss=1.1259 | val_loss=1.1378 | 30.5s
+Epoch 28/200 | train_loss=1.1424 | val_loss=1.1327 | 30.5s
+Epoch 29/200 | train_loss=1.1186 | val_loss=1.1404 | 30.5s
+Epoch 30/200 | train_loss=1.0885 | val_loss=1.0793 | 30.4s
+Epoch 31/200 | train_loss=1.0918 | val_loss=1.1482 | 30.5s
+Epoch 32/200 | train_loss=1.0919 | val_loss=1.1200 | 30.5s
+Epoch 33/200 | train_loss=1.0952 | val_loss=1.1053 | 30.4s
+Epoch 34/200 | train_loss=1.0593 | val_loss=1.1482 | 30.4s
+Epoch 35/200 | train_loss=1.0512 | val_loss=1.1001 | 30.5s
+Epoch 36/200 | train_loss=1.0821 | val_loss=1.1162 | 30.5s
+Epoch 37/200 | train_loss=1.0708 | val_loss=1.1248 | 30.5s
+Epoch 38/200 | train_loss=1.0518 | val_loss=1.1191 | 30.5s
+Epoch 39/200 | train_loss=1.0198 | val_loss=1.0800 | 30.5s
+Epoch 40/200 | train_loss=1.0025 | val_loss=1.0685 | 30.4s
+Epoch 41/200 | train_loss=1.0204 | val_loss=1.0641 | 30.5s
+Epoch 42/200 | train_loss=0.9886 | val_loss=1.0241 | 30.5s
+Epoch 43/200 | train_loss=0.9844 | val_loss=1.0782 | 30.4s
+Epoch 44/200 | train_loss=0.9966 | val_loss=1.0384 | 30.5s
+Epoch 45/200 | train_loss=0.9953 | val_loss=1.1077 | 30.5s
+Epoch 46/200 | train_loss=0.9772 | val_loss=1.0335 | 30.4s
+Epoch 47/200 | train_loss=0.9629 | val_loss=1.0216 | 30.5s
+Epoch 48/200 | train_loss=0.9732 | val_loss=1.0424 | 30.4s
+Epoch 49/200 | train_loss=0.9539 | val_loss=1.0174 | 29.9s
+Epoch 50/200 | train_loss=0.9567 | val_loss=1.0202 | 29.9s
+Epoch 51/200 | train_loss=0.9441 | val_loss=1.0275 | 29.9s
+Epoch 52/200 | train_loss=0.9426 | val_loss=1.0392 | 29.9s
+Epoch 53/200 | train_loss=0.9280 | val_loss=1.0917 | 29.9s
+Epoch 54/200 | train_loss=0.9231 | val_loss=1.0477 | 29.9s
+Epoch 55/200 | train_loss=0.9514 | val_loss=1.0865 | 29.9s
+Epoch 56/200 | train_loss=0.9295 | val_loss=1.0932 | 29.8s
+Epoch 57/200 | train_loss=0.9235 | val_loss=1.0331 | 29.9s
+Epoch 58/200 | train_loss=0.9121 | val_loss=1.0494 | 29.9s
+Epoch 59/200 | train_loss=0.8890 | val_loss=1.0757 | 29.8s
+Epoch 60/200 | train_loss=0.9188 | val_loss=1.0284 | 29.8s
+Epoch 61/200 | train_loss=0.8989 | val_loss=1.0235 | 29.8s
+Epoch 62/200 | train_loss=0.8829 | val_loss=1.0531 | 29.8s
+Epoch 63/200 | train_loss=0.8807 | val_loss=0.9822 | 29.8s
+Epoch 64/200 | train_loss=0.8738 | val_loss=1.0564 | 29.8s
+Epoch 65/200 | train_loss=0.8901 | val_loss=1.0189 | 29.8s
+Epoch 66/200 | train_loss=0.8572 | val_loss=1.0347 | 29.8s
+Epoch 67/200 | train_loss=0.8891 | val_loss=1.0193 | 29.8s
+Epoch 68/200 | train_loss=0.8636 | val_loss=1.0207 | 29.8s
+Epoch 69/200 | train_loss=0.8725 | val_loss=1.1141 | 29.8s
+Epoch 70/200 | train_loss=0.8770 | val_loss=1.0285 | 29.8s
+Epoch 71/200 | train_loss=0.8504 | val_loss=1.0239 | 29.8s
+Epoch 72/200 | train_loss=0.8379 | val_loss=1.0641 | 29.8s
+Epoch 73/200 | train_loss=0.8420 | val_loss=1.0545 | 29.8s
+Epoch 74/200 | train_loss=0.8543 | val_loss=1.0184 | 29.8s
+Epoch 75/200 | train_loss=0.8396 | val_loss=1.0502 | 29.8s
+Epoch 76/200 | train_loss=0.8304 | val_loss=1.0158 | 29.8s
+Epoch 77/200 | train_loss=0.8474 | val_loss=1.0346 | 29.8s
+Epoch 78/200 | train_loss=0.8248 | val_loss=1.0581 | 29.8s
+Epoch 79/200 | train_loss=0.8364 | val_loss=1.0469 | 29.8s
+Epoch 80/200 | train_loss=0.8351 | val_loss=1.0883 | 29.8s
+Epoch 81/200 | train_loss=0.8015 | val_loss=1.0025 | 29.8s
+Epoch 82/200 | train_loss=0.8067 | val_loss=1.0439 | 29.8s
+Epoch 83/200 | train_loss=0.7900 | val_loss=1.0002 | 29.8s
+Early stopping at epoch 83: best_val_loss=0.9822
+Restored best model from epoch 63 with val_loss=0.9822
+--- Metrics: 5. Deep Transformer GELU wide-head ---
+    Accuracy          : 0.6005
+    Balanced Accuracy : 0.6322
+    Macro F1          : 0.4871
+    Weighted F1       : 0.6569
+    ROC AUC (micro)   : 0.9001
+    ROC AUC (macro)   : 0.9051
+    best_epoch        : 63
+    best_val_loss     : 0.9822
+    train_losses      : [1.9489, 1.9469, 1.9424, 1.9403, 1.9329, 1.9214, 1.8488, 1.7502, 1.629, 1.5706, 1.5168, 1.4585, 1.3739, 1.3644, 1.3583, 1.3199, 1.291, 1.2814, 1.2489, 1.2511, 1.2366, 1.2068, 1.1809, 1.1615, 1.1362, 1.1697, 1.1259, 1.1424, 1.1186, 1.0885, 1.0918, 1.0919, 1.0952, 1.0593, 1.0512, 1.0821, 1.0708, 1.0518, 1.0198, 1.0025, 1.0204, 0.9886, 0.9844, 0.9966, 0.9953, 0.9772, 0.9629, 0.9732, 0.9539, 0.9567, 0.9441, 0.9426, 0.928, 0.9231, 0.9514, 0.9295, 0.9235, 0.9121, 0.889, 0.9188, 0.8989, 0.8829, 0.8807, 0.8738, 0.8901, 0.8572, 0.8891, 0.8636, 0.8725, 0.877, 0.8504, 0.8379, 0.842, 0.8543, 0.8396, 0.8304, 0.8474, 0.8248, 0.8364, 0.8351, 0.8015, 0.8067, 0.79]
+    val_losses        : [1.9465, 1.9445, 1.9391, 1.9328, 1.9411, 1.9181, 1.8303, 1.7238, 1.5484, 1.4668, 1.5375, 1.351, 1.3396, 1.2961, 1.4143, 1.2691, 1.2723, 1.2767, 1.3262, 1.2068, 1.2119, 1.1725, 1.1545, 1.1825, 1.148, 1.1409, 1.1378, 1.1327, 1.1404, 1.0793, 1.1482, 1.12, 1.1053, 1.1482, 1.1001, 1.1162, 1.1248, 1.1191, 1.08, 1.0685, 1.0641, 1.0241, 1.0782, 1.0384, 1.1077, 1.0335, 1.0216, 1.0424, 1.0174, 1.0202, 1.0275, 1.0392, 1.0917, 1.0477, 1.0865, 1.0932, 1.0331, 1.0494, 1.0757, 1.0284, 1.0235, 1.0531, 0.9822, 1.0564, 1.0189, 1.0347, 1.0193, 1.0207, 1.1141, 1.0285, 1.0239, 1.0641, 1.0545, 1.0184, 1.0502, 1.0158, 1.0346, 1.0581, 1.0469, 1.0883, 1.0025, 1.0439, 1.0002]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer                   0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU              0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+4. Deep Transformer wide-head         0.6237             0.6081    0.4845       0.6768           0.9116           0.9034
+5. Deep Transformer GELU wide-head    0.6005             0.6322    0.4871       0.6569           0.9001           0.9051
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+=== Experiment: 6. Conv1d+Transformer | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled'] | seq_len=512 | batch=768 ===
+Model: ConvTransformer | params=2,078,599 | input_dim=4
+Epoch 01/200 | train_loss=3.4720 | val_loss=1.9679 | 31.5s
+Epoch 02/200 | train_loss=2.3087 | val_loss=1.9504 | 30.4s
+Epoch 03/200 | train_loss=1.9924 | val_loss=1.9480 | 30.5s
+Epoch 04/200 | train_loss=1.9654 | val_loss=1.9395 | 30.5s
+Epoch 05/200 | train_loss=1.9573 | val_loss=1.9364 | 30.4s
+Epoch 06/200 | train_loss=1.9395 | val_loss=1.9389 | 30.5s
+Epoch 07/200 | train_loss=1.9323 | val_loss=1.9500 | 30.4s
+Epoch 08/200 | train_loss=1.9334 | val_loss=1.9322 | 30.4s
+Epoch 09/200 | train_loss=1.9237 | val_loss=1.9742 | 30.5s
+Epoch 10/200 | train_loss=1.9179 | val_loss=2.0016 | 30.4s
+Epoch 11/200 | train_loss=1.9177 | val_loss=2.1234 | 30.5s
+Epoch 12/200 | train_loss=1.9019 | val_loss=2.1511 | 30.5s
+Epoch 13/200 | train_loss=1.9052 | val_loss=2.0240 | 30.5s
+Epoch 14/200 | train_loss=1.8632 | val_loss=1.9074 | 30.5s
+Epoch 15/200 | train_loss=1.8534 | val_loss=2.1564 | 30.5s
+Epoch 16/200 | train_loss=1.7890 | val_loss=2.0857 | 30.5s
+Epoch 17/200 | train_loss=1.7333 | val_loss=2.1926 | 30.5s
+Epoch 18/200 | train_loss=1.7001 | val_loss=2.4693 | 30.5s
+Epoch 19/200 | train_loss=1.7666 | val_loss=1.7199 | 30.5s
+Epoch 20/200 | train_loss=1.7271 | val_loss=1.9026 | 30.5s
+Epoch 21/200 | train_loss=1.6782 | val_loss=1.9067 | 30.5s
+Epoch 22/200 | train_loss=1.7137 | val_loss=2.0233 | 30.5s
+Epoch 23/200 | train_loss=1.6648 | val_loss=1.8458 | 30.5s
+Epoch 24/200 | train_loss=1.6579 | val_loss=1.7546 | 30.5s
+Epoch 25/200 | train_loss=1.6379 | val_loss=1.8719 | 30.5s
+Epoch 26/200 | train_loss=1.6304 | val_loss=1.7831 | 30.5s
+Epoch 27/200 | train_loss=1.5815 | val_loss=1.7977 | 30.5s
+Epoch 28/200 | train_loss=1.6323 | val_loss=1.7283 | 30.5s
+Epoch 29/200 | train_loss=1.6246 | val_loss=1.8309 | 30.5s
+Epoch 30/200 | train_loss=1.6529 | val_loss=1.8510 | 30.5s
+Epoch 31/200 | train_loss=1.6011 | val_loss=1.8783 | 30.5s
+Epoch 32/200 | train_loss=1.6272 | val_loss=2.0035 | 30.5s
+Epoch 33/200 | train_loss=1.5775 | val_loss=1.9986 | 30.5s
+Epoch 34/200 | train_loss=1.5893 | val_loss=1.7930 | 30.5s
+Epoch 35/200 | train_loss=1.5615 | val_loss=1.8642 | 30.5s
+Epoch 36/200 | train_loss=1.5608 | val_loss=1.8062 | 30.5s
+Epoch 37/200 | train_loss=1.5571 | val_loss=1.9061 | 30.5s
+Epoch 38/200 | train_loss=1.5753 | val_loss=1.7865 | 30.5s
+Epoch 39/200 | train_loss=1.5655 | val_loss=1.9723 | 30.5s
+Early stopping at epoch 39: best_val_loss=1.7199
+Restored best model from epoch 19 with val_loss=1.7199
+--- Metrics: 6. Conv1d+Transformer ---
+    Accuracy          : 0.1254
+    Balanced Accuracy : 0.3022
+    Macro F1          : 0.1400
+    Weighted F1       : 0.1447
+    ROC AUC (micro)   : 0.6937
+    ROC AUC (macro)   : 0.6628
+    best_epoch        : 19
+    best_val_loss     : 1.7199
+    train_losses      : [3.472, 2.3087, 1.9924, 1.9654, 1.9573, 1.9395, 1.9323, 1.9334, 1.9237, 1.9179, 1.9177, 1.9019, 1.9052, 1.8632, 1.8534, 1.789, 1.7333, 1.7001, 1.7666, 1.7271, 1.6782, 1.7137, 1.6648, 1.6579, 1.6379, 1.6304, 1.5815, 1.6323, 1.6246, 1.6529, 1.6011, 1.6272, 1.5775, 1.5893, 1.5615, 1.5608, 1.5571, 1.5753, 1.5655]
+    val_losses        : [1.9679, 1.9504, 1.948, 1.9395, 1.9364, 1.9389, 1.95, 1.9322, 1.9742, 2.0016, 2.1234, 2.1511, 2.024, 1.9074, 2.1564, 2.0857, 2.1926, 2.4693, 1.7199, 1.9026, 1.9067, 2.0233, 1.8458, 1.7546, 1.8719, 1.7831, 1.7977, 1.7283, 1.8309, 1.851, 1.8783, 2.0035, 1.9986, 1.793, 1.8642, 1.8062, 1.9061, 1.7865, 1.9723]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer                   0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU              0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+4. Deep Transformer wide-head         0.6237             0.6081    0.4845       0.6768           0.9116           0.9034
+5. Deep Transformer GELU wide-head    0.6005             0.6322    0.4871       0.6569           0.9001           0.9051
+6. Conv1d+Transformer                 0.1254             0.3022    0.1400       0.1447           0.6937           0.6628
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+=== Experiment: 7. Conv1d+Transformer +features | features=['mjd_delta', 'lgwave', 'flux_scaled', 'flux_err_scaled', 'flux_mean_log', 'flux_std_log'] | seq_len=512 | batch=768 ===
+Model: ConvTransformer | params=2,079,879 | input_dim=6
+Epoch 01/200 | train_loss=3.4951 | val_loss=1.9846 | 30.7s
+Epoch 02/200 | train_loss=2.1231 | val_loss=1.9419 | 30.7s
+Epoch 03/200 | train_loss=1.9680 | val_loss=1.9560 | 30.7s
+Epoch 04/200 | train_loss=1.9416 | val_loss=1.9502 | 30.7s
+Epoch 05/200 | train_loss=1.9075 | val_loss=1.8293 | 30.7s
+Epoch 06/200 | train_loss=1.7279 | val_loss=1.6710 | 30.7s
+Epoch 07/200 | train_loss=1.5999 | val_loss=1.7365 | 30.7s
+Epoch 08/200 | train_loss=1.5744 | val_loss=1.5335 | 30.7s
+Epoch 09/200 | train_loss=1.6424 | val_loss=1.8159 | 30.7s
+Epoch 10/200 | train_loss=1.5145 | val_loss=1.6886 | 30.7s
+Epoch 11/200 | train_loss=1.4726 | val_loss=1.6419 | 30.7s
+Epoch 12/200 | train_loss=1.4418 | val_loss=1.5522 | 30.7s
+Epoch 13/200 | train_loss=1.4312 | val_loss=1.4757 | 30.7s
+Epoch 14/200 | train_loss=1.3967 | val_loss=1.4704 | 30.7s
+Epoch 15/200 | train_loss=1.4026 | val_loss=1.4533 | 30.7s
+Epoch 16/200 | train_loss=1.3991 | val_loss=1.4971 | 30.8s
+Epoch 17/200 | train_loss=1.4013 | val_loss=1.5596 | 30.7s
+Epoch 18/200 | train_loss=1.4044 | val_loss=1.6584 | 30.7s
+Epoch 19/200 | train_loss=1.4102 | val_loss=1.5741 | 30.7s
+Epoch 20/200 | train_loss=1.3566 | val_loss=1.5531 | 30.7s
+Epoch 21/200 | train_loss=1.3650 | val_loss=1.6249 | 30.7s
+Epoch 22/200 | train_loss=1.3566 | val_loss=1.5480 | 30.7s
+Epoch 23/200 | train_loss=1.3386 | val_loss=1.4548 | 30.7s
+Epoch 24/200 | train_loss=1.3540 | val_loss=1.5650 | 30.7s
+Epoch 25/200 | train_loss=1.3868 | val_loss=1.5541 | 30.7s
+Epoch 26/200 | train_loss=1.3505 | val_loss=1.5220 | 30.7s
+Epoch 27/200 | train_loss=1.3155 | val_loss=1.4978 | 30.7s
+Epoch 28/200 | train_loss=1.3389 | val_loss=1.4998 | 30.8s
+Epoch 29/200 | train_loss=1.3189 | val_loss=1.5074 | 30.7s
+Epoch 30/200 | train_loss=1.3084 | val_loss=1.4951 | 30.7s
+Epoch 31/200 | train_loss=1.2680 | val_loss=1.5493 | 30.8s
+Epoch 32/200 | train_loss=1.2708 | val_loss=1.4882 | 30.9s
+Epoch 33/200 | train_loss=1.2546 | val_loss=1.4549 | 30.7s
+Epoch 34/200 | train_loss=1.2411 | val_loss=1.5286 | 30.7s
+Epoch 35/200 | train_loss=1.2461 | val_loss=1.5744 | 30.7s
+Early stopping at epoch 35: best_val_loss=1.4533
+Restored best model from epoch 15 with val_loss=1.4533
+--- Metrics: 7. Conv1d+Transformer +features ---
+    Accuracy          : 0.1403
+    Balanced Accuracy : 0.4503
+    Macro F1          : 0.2270
+    Weighted F1       : 0.1200
+    ROC AUC (micro)   : 0.7602
+    ROC AUC (macro)   : 0.7550
+    best_epoch        : 15
+    best_val_loss     : 1.4533
+    train_losses      : [3.4951, 2.1231, 1.968, 1.9416, 1.9075, 1.7279, 1.5999, 1.5744, 1.6424, 1.5145, 1.4726, 1.4418, 1.4312, 1.3967, 1.4026, 1.3991, 1.4013, 1.4044, 1.4102, 1.3566, 1.365, 1.3566, 1.3386, 1.354, 1.3868, 1.3505, 1.3155, 1.3389, 1.3189, 1.3084, 1.268, 1.2708, 1.2546, 1.2411, 1.2461]
+    val_losses        : [1.9846, 1.9419, 1.956, 1.9502, 1.8293, 1.671, 1.7365, 1.5335, 1.8159, 1.6886, 1.6419, 1.5522, 1.4757, 1.4704, 1.4533, 1.4971, 1.5596, 1.6584, 1.5741, 1.5531, 1.6249, 1.548, 1.4548, 1.565, 1.5541, 1.522, 1.4978, 1.4998, 1.5074, 1.4951, 1.5493, 1.4882, 1.4549, 1.5286, 1.5744]
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer                   0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU              0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+4. Deep Transformer wide-head         0.6237             0.6081    0.4845       0.6768           0.9116           0.9034
+5. Deep Transformer GELU wide-head    0.6005             0.6322    0.4871       0.6569           0.9001           0.9051
+6. Conv1d+Transformer                 0.1254             0.3022    0.1400       0.1447           0.6937           0.6628
+7. Conv1d+Transformer +features       0.1403             0.4503    0.2270       0.1200           0.7602           0.7550
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779
+
+===== Сводная таблица метрик =====
+                                    Accuracy  Balanced Accuracy  Macro F1  Weighted F1  ROC AUC (micro)  ROC AUC (macro)
+1. Transformer+Linear                 0.6005             0.5833    0.4494       0.6449           0.9003           0.8768
+2. Deep Transformer                   0.6579             0.6159    0.5015       0.6913           0.9179           0.9004
+3. Deep Transformer GELU              0.6866             0.6561    0.5429       0.7215           0.9326           0.9191
+4. Deep Transformer wide-head         0.6237             0.6081    0.4845       0.6768           0.9116           0.9034
+5. Deep Transformer GELU wide-head    0.6005             0.6322    0.4871       0.6569           0.9001           0.9051
+6. Conv1d+Transformer                 0.1254             0.3022    0.1400       0.1447           0.6937           0.6628
+7. Conv1d+Transformer +features       0.1403             0.4503    0.2270       0.1200           0.7602           0.7550
+
+Все результаты сохранены в: /home/vkbaymakanov/results/results-4123779

@@ -1,0 +1,4 @@
+device = cuda
+DATA_DIR = /home/vkbaymakanov/datasets/Plasticc
+OUTPUT_DIR = /home/vkbaymakanov/results/results-4074321
+NUM_EPOCHS = 200 | PATIENCE = 10 | N_JOBS = 2
